@@ -1,0 +1,135 @@
+{
+  "id": "spring-cream",
+  "name": "春院米白",
+  "nameEn": "Spring Courtyard Cream",
+  "aliases": [
+    "春院",
+    "米白红绿",
+    "宣纸红绿",
+    "焕新家",
+    "spring-cream"
+  ],
+  "desc": "宣纸米底 + 清刻宋标题 + 松绿主字朱红压轴 + 印章。把红配绿做成有呼吸的样子。适合邀请函、官网首屏、高端家装、春季展。",
+  "tags": [
+    "家博会",
+    "春季展",
+    "邀请函",
+    "红配绿",
+    "东方",
+    "高端"
+  ],
+  "needsImage": false,
+  "tokens": {
+    "bg": "#f6f0e2",
+    "fg": "#17392b",
+    "accent": "#c5392b",
+    "accent2": "#3f8560",
+    "muted": "#7b6e5c"
+  },
+  "bgColor": {
+    "type": "linear",
+    "angle": 165,
+    "stops": [
+      [
+        0,
+        "#fcf7ec"
+      ],
+      [
+        0.55,
+        "#f4ecda"
+      ],
+      [
+        1,
+        "#e8dec7"
+      ]
+    ]
+  },
+  "fonts": {
+    "display": "方正清刻本悦宋简体",
+    "displayLatin": "BOD-B",
+    "title": "SourceHanSerifSC-Bold",
+    "titleLatin": "BOD-B",
+    "body": "SourceHanSansCN-Regular",
+    "bodyLatin": "HelveticaNeueLTPro-Roman",
+    "meta": "SourceHanSansCN-Regular",
+    "metaLatin": "HelveticaNeueLTPro-Roman",
+    "kicker": "SourceHanSansCN-Medium",
+    "kickerLatin": "HelveticaNeueLTPro-Roman",
+    "latin": "HelveticaNeueLTPro-Roman"
+  },
+  "tracking": {
+    "display": 46,
+    "kicker": 340,
+    "subtitle": 80,
+    "meta": 120,
+    "micro": 210,
+    "brand": 200,
+    "body": 40
+  },
+  "leading": {
+    "display": 1.24,
+    "subtitle": 1.62
+  },
+  "scale": {
+    "display": 0.124,
+    "kicker": 0.0136,
+    "meta": 0.0192,
+    "subtitle": 0.036,
+    "body": 0.025
+  },
+  "layout": {
+    "margin": 0.098,
+    "align": "left",
+    "footer": "split",
+    "columnWidth": 0.46,
+    "subWidth": 0.7,
+    "noImgWidth": 0.74,
+    "landscapeScale": 1.2,
+    "safeTop": 0.024
+  },
+  "titleAccent": true,
+  "decor": [
+    {
+      "kind": "frame",
+      "inset": 0.03,
+      "width": 1,
+      "alpha": 0.18,
+      "color": "accent2"
+    },
+    {
+      "kind": "block",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 0.016,
+      "color": "accent"
+    },
+    {
+      "kind": "seal",
+      "x": 0.862,
+      "anchorY": "aboveFooter",
+      "offsetY": -0.022,
+      "size": 0.05,
+      "color": "accent"
+    },
+    {
+      "kind": "rule",
+      "anchorY": "aboveFooter",
+      "offsetY": 0.012,
+      "x0": 0.098,
+      "x1": 0.65,
+      "color": "accent2",
+      "alpha": 0.3,
+      "width": 1,
+      "fade": true
+    },
+    {
+      "kind": "noise",
+      "alpha": 0.07,
+      "density": 0.34,
+      "color": "fg",
+      "layer": "front"
+    }
+  ],
+  "prompt": "chinese rice paper texture, soft cream background, fresh green bamboo leaf shadow, vermilion red seal, spring sunlight, generous negative space, no text"
+}

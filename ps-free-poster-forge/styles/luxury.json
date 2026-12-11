@@ -1,0 +1,46 @@
+{
+  "id": "luxury",
+  "name": "高级黑金",
+  "nameEn": "Black Gold Luxury",
+  "aliases": ["奢华", "黑金", "高级", "奢侈品", "luxury", "高定", "珠宝"],
+  "desc": "纯黑底 + 细宋体 + 金色细框 + 极宽字距。少即是贵，字距就是价格。适合奢侈品、珠宝、高定、私人银行。",
+  "tags": ["奢华", "珠宝", "高定", "腕表", "私人银行", "酒店"],
+  "needsImage": false,
+  "tokens": {
+    "bg": "#0a0908",
+    "fg": "#f0e9dd",
+    "accent": "#c9a227",
+    "accent2": "#8a6f2e",
+    "muted": "#8d8272"
+  },
+  "bgColor": {
+    "type": "linear",
+    "angle": 145,
+    "stops": [[0, "#0b0a09"], [0.55, "#12100d"], [1, "#080706"]]
+  },
+  "fonts": {
+    "display": "SourceHanSerifSC-Light",
+    "displayLatin": "BOD-R",
+    "title": "SourceHanSerifSC-Light",
+    "titleLatin": "BOD-R",
+    "body": "SourceHanSerifSC-Light",
+    "bodyLatin": "HelveticaNeueLTPro-Lt",
+    "meta": "SourceHanSansCN-Light",
+    "metaLatin": "HelveticaNeueLTPro-Lt",
+    "kicker": "SourceHanSansCN-Light",
+    "kickerLatin": "HelveticaNeueLTPro-Lt",
+    "latin": "HelveticaNeueLTPro-Lt"
+  },
+  "tracking": { "display": 150, "kicker": 420, "subtitle": 90, "meta": 180, "micro": 280, "brand": 240 },
+  "leading": { "display": 1.42, "subtitle": 2.1 },
+  "scale": { "display": 0.076, "kicker": 0.0128, "meta": 0.0185, "subtitle": 0.0205 },
+  "layout": { "margin": 0.118, "align": "center", "footer": "center", "columnWidth": 0.5, "subWidth": 0.76 },
+  "textGlow": { "color": "#c9a227", "blur": 0.16 },
+  "decor": [
+    { "kind": "frame", "inset": 0.042, "alpha": 0.55, "width": 1, "color": "accent" },
+    { "kind": "frame", "inset": 0.052, "alpha": 0.25, "width": 0.8, "color": "accent" },
+    { "kind": "vignette", "alpha": 0.5 },
+    { "kind": "noise", "alpha": 0.035, "density": 0.22, "layer": "front" }
+  ],
+  "prompt": "luxury black gold still life, dark velvet background, single gold object, dramatic rim light, ultra premium, jewelry advertising, macro, no text"
+}

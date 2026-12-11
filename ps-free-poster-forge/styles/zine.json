@@ -1,0 +1,107 @@
+{
+  "id": "zine",
+  "name": "手作拼贴",
+  "nameEn": "Zine Collage",
+  "aliases": [
+    "拼贴",
+    "手作",
+    "zine",
+    "手账",
+    "独立杂志",
+    "文创",
+    "胶带"
+  ],
+  "desc": "米白纸底 + 胶带 + 做旧噪点 + 歪斜的层次。像手工贴出来的，有一点糙才对。适合独立杂志、文创、小展览、手作市集。",
+  "tags": [
+    "拼贴",
+    "文创",
+    "独立杂志",
+    "手作",
+    "市集",
+    "展览"
+  ],
+  "needsImage": false,
+  "tokens": {
+    "bg": "#f4efe3",
+    "fg": "#1c1a17",
+    "accent": "#d94f2b",
+    "accent2": "#2b5d8a",
+    "muted": "#6a6259"
+  },
+  "bgColor": "#f4efe3",
+  "fonts": {
+    "display": "方正清刻本悦宋简体",
+    "displayLatin": "BOD-B",
+    "title": "SourceHanSerifSC-Bold",
+    "titleLatin": "BOD-B",
+    "body": "STKaiti",
+    "bodyLatin": "Georgia",
+    "meta": "SourceHanSansCN-Regular",
+    "metaLatin": "Georgia",
+    "kicker": "STKaiti",
+    "kickerLatin": "BOD-R",
+    "latin": "Georgia"
+  },
+  "tracking": {
+    "display": 30,
+    "kicker": 200,
+    "subtitle": 40,
+    "meta": 60,
+    "micro": 130,
+    "brand": 90
+  },
+  "leading": {
+    "display": 1.2,
+    "subtitle": 1.9
+  },
+  "scale": {
+    "display": 0.096,
+    "kicker": 0.0148,
+    "meta": 0.0205,
+    "subtitle": 0.0235
+  },
+  "layout": {
+    "margin": 0.086,
+    "align": "left",
+    "footer": "split",
+    "columnWidth": 0.48,
+    "subWidth": 0.8
+  },
+  "decor": [
+    {
+      "kind": "tape",
+      "x": 0.3,
+      "y": 0.026,
+      "w": 0.26,
+      "h": 0.03,
+      "angle": -6,
+      "color": "accent",
+      "alpha": 0.24
+    },
+    {
+      "kind": "tape",
+      "x": 0.79,
+      "y": 0.705,
+      "w": 0.19,
+      "h": 0.028,
+      "angle": 9,
+      "color": "accent2",
+      "alpha": 0.2
+    },
+    {
+      "kind": "frame",
+      "inset": 0.05,
+      "alpha": 0.16,
+      "width": 1,
+      "color": "fg"
+    },
+    {
+      "kind": "noise",
+      "alpha": 0.1,
+      "density": 0.38,
+      "color": "fg",
+      "layer": "front"
+    }
+  ],
+  "prompt": "collage art zine aesthetic, torn paper edges, masking tape, risograph overprint texture, muted terracotta and slate blue, handmade, no text"
+}

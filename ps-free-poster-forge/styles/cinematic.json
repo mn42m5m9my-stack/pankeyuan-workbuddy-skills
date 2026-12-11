@@ -1,0 +1,101 @@
+{
+  "id": "cinematic",
+  "name": "电影感",
+  "nameEn": "Cinematic",
+  "aliases": [
+    "电影",
+    "cinematic",
+    "影视",
+    "宽银幕",
+    "沉浸",
+    "剧情",
+    "悬疑"
+  ],
+  "desc": "宽银幕黑边 + 暗角 + 衬线标题 + 暖金色点缀。像一张电影前导海报。适合影视、游戏、沉浸展、剧场。需要有主视觉图。",
+  "tags": [
+    "电影",
+    "影视",
+    "游戏",
+    "沉浸展",
+    "剧场",
+    "发布"
+  ],
+  "needsImage": true,
+  "tokens": {
+    "bg": "#07070a",
+    "fg": "#f5f2ec",
+    "accent": "#d4a24c",
+    "accent2": "#8c2f2f",
+    "muted": "#9b9488"
+  },
+  "bgColor": "#07070a",
+  "fonts": {
+    "display": "SourceHanSerifSC-Bold",
+    "displayLatin": "BOD-B",
+    "title": "SourceHanSerifSC-Bold",
+    "titleLatin": "BOD-B",
+    "body": "SourceHanSerifSC-Regular",
+    "bodyLatin": "HelveticaNeueLTPro-Roman",
+    "meta": "SourceHanSansCN-Regular",
+    "metaLatin": "HelveticaNeueLTPro-Roman",
+    "kicker": "SourceHanSansCN-Regular",
+    "kickerLatin": "BOD-R",
+    "latin": "HelveticaNeueLTPro-Roman"
+  },
+  "tracking": {
+    "display": 95,
+    "kicker": 320,
+    "subtitle": 55,
+    "meta": 110,
+    "micro": 210,
+    "brand": 160
+  },
+  "leading": {
+    "display": 1.3,
+    "subtitle": 1.9
+  },
+  "scale": {
+    "display": 0.086,
+    "kicker": 0.0135,
+    "meta": 0.0198,
+    "subtitle": 0.0225
+  },
+  "layout": {
+    "margin": 0.105,
+    "align": "center",
+    "footer": "center",
+    "columnWidth": 0.46,
+    "subWidth": 0.74,
+    "safeTop": 0.072,
+    "safeBottom": 0.072
+  },
+  "decor": [
+    {
+      "kind": "block",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 0.072,
+      "color": "#000000"
+    },
+    {
+      "kind": "block",
+      "x": 0,
+      "y": 0.928,
+      "w": 1,
+      "h": 0.072,
+      "color": "#000000"
+    },
+    {
+      "kind": "vignette",
+      "alpha": 0.62
+    },
+    {
+      "kind": "noise",
+      "alpha": 0.07,
+      "density": 0.3,
+      "layer": "front"
+    }
+  ],
+  "prompt": "cinematic film still, anamorphic lens flare, teal and amber color grade, moody dramatic lighting, shallow depth of field, 2.39:1 composition, no text"
+}

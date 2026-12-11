@@ -1,0 +1,47 @@
+{
+  "id": "tech",
+  "name": "科技未来",
+  "nameEn": "Tech Futurism",
+  "aliases": ["科技", "科技感", "未来", "未来风", "tech", "futuristic"],
+  "desc": "深空底色 + 青蓝光晕 + 细网格。冷、锐、有光感。适合科技发布会、数字产品、智能硬件、行业峰会。",
+  "tags": ["科技", "发布会", "展会KV", "数字产品", "智能硬件", "峰会"],
+  "needsImage": false,
+  "tokens": {
+    "bg": "#05070e",
+    "fg": "#ffffff",
+    "accent": "#4de3ff",
+    "accent2": "#7b5cff",
+    "muted": "#8ba0b8"
+  },
+  "bgColor": {
+    "type": "linear",
+    "angle": 125,
+    "stops": [[0, "#04060c"], [0.55, "#0a1322"], [1, "#0c1a2e"]]
+  },
+  "fonts": {
+    "display": "MiSans-Heavy",
+    "displayLatin": "DINNextW1G-Black",
+    "title": "MiSans-Bold",
+    "titleLatin": "DINNextW1G-Black",
+    "body": "MiSans-Regular",
+    "bodyLatin": "DIN-REGULAR",
+    "meta": "MiSans-Regular",
+    "metaLatin": "DIN-Medium",
+    "kicker": "MiSans-Regular",
+    "kickerLatin": "DIN-Medium",
+    "latin": "DIN-REGULAR"
+  },
+  "tracking": { "display": -22, "kicker": 300, "subtitle": 45, "meta": 110, "micro": 180, "brand": 160 },
+  "leading": { "display": 1.04, "subtitle": 1.78 },
+  "scale": { "display": 0.106, "kicker": 0.0152, "meta": 0.024, "subtitle": 0.0265 },
+  "layout": { "margin": 0.078, "align": "left", "footer": "split", "columnWidth": 0.47, "subWidth": 0.8 },
+  "textGlow": { "color": "#4de3ff", "blur": 0.26 },
+  "decor": [
+    { "kind": "glow", "x": 0.84, "y": 0.16, "r": 0.66, "color": "accent", "alpha": 0.2 },
+    { "kind": "glow", "x": 0.1, "y": 0.92, "r": 0.55, "color": "accent2", "alpha": 0.15 },
+    { "kind": "grid", "step": 0.05, "alpha": 0.045, "width": 1 },
+    { "kind": "corner", "len": 0.036, "inset": 0.026, "alpha": 0.75 },
+    { "kind": "noise", "alpha": 0.055, "density": 0.3, "layer": "front" }
+  ],
+  "prompt": "futuristic tech product key visual, deep navy void, volumetric cyan and violet light rays, fine grid overlay, floating translucent glass panels, ultra sharp, cinematic rim light, 8k, no text"
+}

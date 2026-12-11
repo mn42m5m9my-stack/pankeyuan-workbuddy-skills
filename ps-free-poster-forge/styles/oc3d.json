@@ -1,0 +1,45 @@
+{
+  "id": "oc3d",
+  "name": "3D渲染",
+  "nameEn": "3D Render",
+  "aliases": ["3d", "三维", "渲染", "oc渲染", "c4d", "潮玩", "ip"],
+  "desc": "浅色渐变底 + 圆润 3D 主体 + 柔光。有塑料质感和可爱感。适合 IP 形象、潮玩、活动 KV、年轻品牌。需要有 3D 主体图。",
+  "tags": ["3D", "潮玩", "IP", "活动KV", "年轻品牌", "展览"],
+  "needsImage": true,
+  "tokens": {
+    "bg": "#eef1ff",
+    "fg": "#1b1a2e",
+    "accent": "#6a5acd",
+    "accent2": "#ff9ecd",
+    "muted": "#5f5d78"
+  },
+  "bgColor": {
+    "type": "linear",
+    "angle": 150,
+    "stops": [[0, "#f4f2ff"], [0.5, "#eae6ff"], [1, "#e2ecff"]]
+  },
+  "fonts": {
+    "display": "MiSans-Heavy",
+    "displayLatin": "Brown-Bold",
+    "title": "MiSans-Bold",
+    "titleLatin": "Brown-Bold",
+    "body": "MiSans-Regular",
+    "bodyLatin": "Brown-Regular",
+    "meta": "MiSans-Medium",
+    "metaLatin": "Brown-Regular",
+    "kicker": "MiSans-Medium",
+    "kickerLatin": "Brown-Regular",
+    "latin": "Brown-Regular"
+  },
+  "tracking": { "display": -8, "kicker": 240, "subtitle": 35, "meta": 80, "micro": 150, "brand": 120 },
+  "leading": { "display": 1.08, "subtitle": 1.75 },
+  "scale": { "display": 0.106, "kicker": 0.0145, "meta": 0.0215, "subtitle": 0.024 },
+  "layout": { "margin": 0.078, "align": "center", "footer": "center", "columnWidth": 0.48, "subWidth": 0.78 },
+  "decor": [
+    { "kind": "glow", "x": 0.5, "y": 0.42, "r": 0.66, "color": "accent2", "alpha": 0.26 },
+    { "kind": "glow", "x": 0.5, "y": 0.8, "r": 0.5, "color": "accent", "alpha": 0.14 },
+    { "kind": "dots", "x": 0.05, "y": 0.06, "w": 0.9, "h": 0.88, "step": 0.045, "r": 1.6, "alpha": 0.16, "color": "accent" },
+    { "kind": "noise", "alpha": 0.04, "density": 0.22, "layer": "front" }
+  ],
+  "prompt": "cute 3d render character, soft clay material, pastel purple and pink, studio softbox lighting, blender octane render, rounded shapes, playful, no text"
+}

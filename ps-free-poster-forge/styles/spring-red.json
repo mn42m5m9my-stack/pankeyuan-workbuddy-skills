@@ -1,0 +1,163 @@
+{
+  "id": "spring-red",
+  "name": "春礼满红",
+  "nameEn": "Spring Full Red",
+  "aliases": [
+    "春礼红",
+    "满版红",
+    "春季展",
+    "家博会",
+    "焕新红",
+    "spring-red"
+  ],
+  "desc": "满版朱红渐层 + 超粗黑顶格 + 新绿压轴。三米外能读清，红里透一口春天的绿。适合家博会、春季展、门店门头、背板。",
+  "tags": [
+    "家博会",
+    "春季展",
+    "展会KV",
+    "红配绿",
+    "节庆",
+    "门头"
+  ],
+  "needsImage": false,
+  "tokens": {
+    "bg": "#c9332a",
+    "fg": "#fdf5e7",
+    "accent": "#a8d8a2",
+    "accent2": "#0d4a34",
+    "muted": "#fbe0cf"
+  },
+  "bgColor": {
+    "type": "linear",
+    "angle": 155,
+    "stops": [
+      [
+        0,
+        "#e4573f"
+      ],
+      [
+        0.46,
+        "#cb332a"
+      ],
+      [
+        1,
+        "#a31f1d"
+      ]
+    ]
+  },
+  "fonts": {
+    "display": "优设标题黑",
+    "displayLatin": "HelveticaNeueLTPro-Blk",
+    "title": "优设标题黑",
+    "titleLatin": "HelveticaNeueLTPro-Blk",
+    "body": "SourceHanSansCN-Bold",
+    "bodyLatin": "HelveticaNeueLTPro-Bd",
+    "meta": "SourceHanSansCN-Regular",
+    "metaLatin": "HelveticaNeueLTPro-Roman",
+    "kicker": "SourceHanSansCN-Bold",
+    "kickerLatin": "HelveticaNeueLTPro-Bd",
+    "latin": "HelveticaNeueLTPro-Roman"
+  },
+  "tracking": {
+    "display": -22,
+    "kicker": 320,
+    "subtitle": 40,
+    "meta": 90,
+    "micro": 190,
+    "brand": 150,
+    "body": 40
+  },
+  "leading": {
+    "display": 1.04,
+    "subtitle": 1.5
+  },
+  "scale": {
+    "display": 0.152,
+    "kicker": 0.0146,
+    "meta": 0.025,
+    "subtitle": 0.038,
+    "body": 0.026
+  },
+  "layout": {
+    "margin": 0.072,
+    "align": "left",
+    "footer": "split",
+    "columnWidth": 0.5,
+    "subWidth": 0.84,
+    "noImgWidth": 0.84,
+    "landscapeScale": 1.1,
+    "safeTop": 0.022,
+    "safeBottom": 0.052
+  },
+  "titleAccent": true,
+  "decor": [
+    {
+      "kind": "glow",
+      "x": 0.86,
+      "y": 0.12,
+      "r": 0.84,
+      "color": "#43996a",
+      "alpha": 0.18
+    },
+    {
+      "kind": "glow",
+      "x": 0.62,
+      "y": 0.66,
+      "r": 0.46,
+      "color": "#8fd6a4",
+      "alpha": 0.08
+    },
+    {
+      "kind": "glow",
+      "x": 0.04,
+      "y": 0.96,
+      "r": 0.58,
+      "color": "#ff9a78",
+      "alpha": 0.18
+    },
+    {
+      "kind": "block",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 0.013,
+      "color": "accent"
+    },
+    {
+      "kind": "block",
+      "x": 0,
+      "y": 0.943,
+      "w": 1,
+      "h": 0.057,
+      "color": "accent2"
+    },
+    {
+      "kind": "arc",
+      "x": 0.5,
+      "y": 0.46,
+      "r": 0.52,
+      "color": "accent",
+      "alpha": 0.07,
+      "width": 1.2
+    },
+    {
+      "kind": "rule",
+      "anchorY": "aboveFooter",
+      "offsetY": -0.048,
+      "x0": 0.072,
+      "x1": 0.56,
+      "color": "accent",
+      "alpha": 0.5,
+      "width": 2,
+      "fade": true
+    },
+    {
+      "kind": "noise",
+      "alpha": 0.055,
+      "density": 0.3,
+      "color": "fg",
+      "layer": "front"
+    }
+  ],
+  "prompt": "vermilion red gradient studio backdrop, fresh spring green leaf shadows, warm cream light, chinese spring festival home expo, minimal geometric, no text"
+}

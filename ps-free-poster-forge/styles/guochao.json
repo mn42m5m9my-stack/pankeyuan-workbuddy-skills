@@ -1,0 +1,45 @@
+{
+  "id": "guochao",
+  "name": "国潮东方",
+  "nameEn": "Chinese Guochao",
+  "aliases": ["国潮", "中国风", "东方", "国风", "新中式", "guochao", "chinese"],
+  "desc": "宣纸米色 + 宋体标题 + 朱红笔触 + 印章。留白讲意境，红要压得住。适合节庆、文旅、白酒茶饮、非遗文创。",
+  "tags": ["国潮", "节庆", "文旅", "白酒", "茶饮", "文创", "非遗"],
+  "needsImage": false,
+  "tokens": {
+    "bg": "#f3e8d0",
+    "fg": "#221a12",
+    "accent": "#b93a2b",
+    "accent2": "#1f4a3d",
+    "muted": "#6b5a45"
+  },
+  "bgColor": {
+    "type": "linear",
+    "angle": 160,
+    "stops": [[0, "#f7eeda"], [0.6, "#f1e4c9"], [1, "#e8d8b8"]]
+  },
+  "fonts": {
+    "display": "方正清刻本悦宋简体",
+    "displayLatin": "BOD-B",
+    "title": "SourceHanSerifSC-Bold",
+    "titleLatin": "BOD-B",
+    "body": "SourceHanSerifSC-Regular",
+    "bodyLatin": "HelveticaNeueLTPro-Roman",
+    "meta": "SourceHanSansCN-Regular",
+    "metaLatin": "HelveticaNeueLTPro-Roman",
+    "kicker": "SourceHanSerifSC-Regular",
+    "kickerLatin": "BOD-R",
+    "latin": "HelveticaNeueLTPro-Roman"
+  },
+  "tracking": { "display": 90, "kicker": 340, "subtitle": 60, "meta": 100, "micro": 220, "brand": 180 },
+  "leading": { "display": 1.26, "subtitle": 1.95 },
+  "scale": { "display": 0.094, "kicker": 0.0142, "meta": 0.0205, "subtitle": 0.0238 },
+  "layout": { "margin": 0.1, "align": "left", "footer": "split", "columnWidth": 0.47, "subWidth": 0.74 },
+  "decor": [
+    { "kind": "brush", "x": 0.055, "y": 0.735, "w": 0.3, "h": 0.013, "color": "accent", "alpha": 0.72 },
+    { "kind": "frame", "inset": 0.028, "alpha": 0.22, "width": 1.2, "color": "accent" },
+    { "kind": "seal", "x": 0.79, "anchorY": "aboveFooter", "offsetY": -0.018, "size": 0.082, "color": "accent" },
+    { "kind": "noise", "alpha": 0.075, "density": 0.34, "color": "fg", "layer": "front" }
+  ],
+  "prompt": "traditional chinese ink wash painting texture, rice paper grain, misty mountains, vermilion red accent, generous negative space, oriental aesthetic, no text"
+}

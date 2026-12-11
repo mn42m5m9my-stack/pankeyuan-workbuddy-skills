@@ -1,0 +1,38 @@
+{
+  "id": "hyperreal",
+  "name": "超写实商业",
+  "nameEn": "Hyperreal Commercial",
+  "aliases": ["超写实", "商业", "产品", "hyperreal", "美妆", "食品", "广告"],
+  "desc": "干净到极致的底 + 产品特写 + 极少装饰。让产品自己说话，文字只做辅助。适合美妆、食品、3C、产品广告。需要有产品图。",
+  "tags": ["超写实", "产品", "美妆", "食品", "3C", "广告"],
+  "needsImage": true,
+  "tokens": {
+    "bg": "#f2f2f0",
+    "fg": "#111111",
+    "accent": "#d94f2b",
+    "accent2": "#1a1a1a",
+    "muted": "#6b6b6b"
+  },
+  "bgColor": "#f2f2f0",
+  "fonts": {
+    "display": "SourceHanSansCN-Bold",
+    "displayLatin": "HelveticaNeueLTPro-Bd",
+    "title": "SourceHanSansCN-Bold",
+    "titleLatin": "HelveticaNeueLTPro-Bd",
+    "body": "SourceHanSansCN-Regular",
+    "bodyLatin": "HelveticaNeueLTPro-Roman",
+    "meta": "SourceHanSansCN-Regular",
+    "metaLatin": "HelveticaNeueLTPro-Roman",
+    "kicker": "SourceHanSansCN-Medium",
+    "kickerLatin": "HelveticaNeueLTPro-Md",
+    "latin": "HelveticaNeueLTPro-Roman"
+  },
+  "tracking": { "display": -18, "kicker": 220, "subtitle": 25, "meta": 60, "micro": 140, "brand": 100 },
+  "leading": { "display": 1.12, "subtitle": 1.7 },
+  "scale": { "display": 0.092, "kicker": 0.0142, "meta": 0.0205, "subtitle": 0.023 },
+  "layout": { "margin": 0.09, "align": "left", "footer": "split", "columnWidth": 0.45, "subWidth": 0.78 },
+  "decor": [
+    { "kind": "rule", "y": 0.145, "x0": 0.09, "x1": 0.26, "alpha": 0.55, "width": 2, "fade": false, "color": "accent" }
+  ],
+  "prompt": "hyperreal product photography, soft studio lighting, clean light grey seamless background, water droplets, ultra sharp macro detail, commercial advertising, no text"
+}

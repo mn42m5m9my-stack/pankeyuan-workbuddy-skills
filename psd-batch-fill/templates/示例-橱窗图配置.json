@@ -1,0 +1,57 @@
+{
+  "template": "模板.psd",
+  "xlsx": "产品表.xlsx",
+  "out": "出图",
+  "format": "jpg",
+  "quality": 10,
+  "naming": "{序号}_{商品名称+型号}",
+  "skip_missing_image": true,
+  "texts": [
+    {
+      "layer": "海信智能互联网电视",
+      "from": "商品名称+型号",
+      "align": "auto"
+    },
+    {
+      "layer": "180°恒动平躺 AI双主力",
+      "from": "商品重要参数",
+      "align": "center",
+      "maxWidth": 470,
+      "maxHeight": 58,
+      "minRatio": 0.45
+    },
+    {
+      "layer": "5999",
+      "from": "活动价",
+      "number": true,
+      "overflow": "push"
+    },
+    {
+      "layer": "1000",
+      "from": "$直降",
+      "number": true,
+      "maxWidth": 148
+    }
+  ],
+  "push": [
+    {
+      "text": "5999",
+      "divider": "形状 1",
+      "gap": 16,
+      "maxPull": 0,
+      "limitFrom": "限时直降              元",
+      "limitFromGap": 12,
+      "followers": []
+    }
+  ],
+  "images": [
+    {
+      "layer": "huaban-7102670377",
+      "from": "LOGO及商品图片",
+      "mode": "cover",
+      "hide": [
+        "huaban-7102670377 拷贝"
+      ]
+    }
+  ]
+}

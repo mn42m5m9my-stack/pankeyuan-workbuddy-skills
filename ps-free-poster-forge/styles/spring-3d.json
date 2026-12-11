@@ -1,0 +1,108 @@
+{
+  "id": "spring-3d",
+  "name": "春日3D微缩",
+  "nameEn": "Spring 3D Miniature",
+  "aliases": [
+    "3D",
+    "3d风",
+    "高级3d",
+    "c4d",
+    "微缩",
+    "渲染",
+    "3D视觉",
+    "spring-3d"
+  ],
+  "desc": "浅暖灰底 + 哑光 3D 微缩家居主体 + 细无衬线宽字距。不靠装饰，靠主体和留白撑住。适合高级家装、展会KV、品牌视觉。必须有 3D 主视觉图。",
+  "tags": [
+    "家博会",
+    "春季展",
+    "3D",
+    "高级",
+    "展会KV",
+    "品牌"
+  ],
+  "needsImage": true,
+  "tokens": {
+    "bg": "#eae6df",
+    "fg": "#21332b",
+    "accent": "#a72a1e",
+    "accent2": "#6f8b78",
+    "muted": "#57655d"
+  },
+  "bgColor": {
+    "type": "linear",
+    "angle": 180,
+    "stops": [
+      [
+        0,
+        "#f3f0ea"
+      ],
+      [
+        1,
+        "#e3dfd7"
+      ]
+    ]
+  },
+  "fonts": {
+    "display": "MiSans-Bold",
+    "displayLatin": "HelveticaNeueLTPro-Bd",
+    "title": "MiSans-Bold",
+    "titleLatin": "HelveticaNeueLTPro-Bd",
+    "body": "SourceHanSansCN-Regular",
+    "bodyLatin": "HelveticaNeueLTPro-Roman",
+    "meta": "HarmonyOSSansSC-Medium",
+    "metaLatin": "HelveticaNeueLTPro-Roman",
+    "kicker": "HarmonyOSSansSC-Medium",
+    "kickerLatin": "HelveticaNeueLTPro-Roman",
+    "latin": "HelveticaNeueLTPro-Roman"
+  },
+  "tracking": {
+    "display": 62,
+    "kicker": 340,
+    "subtitle": 130,
+    "meta": 120,
+    "micro": 220,
+    "brand": 200,
+    "body": 60
+  },
+  "leading": {
+    "display": 1.22,
+    "subtitle": 1.8
+  },
+  "scale": {
+    "display": 0.102,
+    "kicker": 0.0132,
+    "meta": 0.0186,
+    "subtitle": 0.0212,
+    "body": 0.0205
+  },
+  "layout": {
+    "margin": 0.078,
+    "align": "left",
+    "footer": "stack",
+    "columnWidth": 0.44,
+    "subWidth": 0.62,
+    "noImgWidth": 0.62,
+    "landscapeScale": 1.16,
+    "balance": 0.3,
+    "safeBottom": 0.055
+  },
+  "titleAccent": true,
+  "scrim": {
+    "color": "F1EDE5",
+    "top": 0,
+    "bottom": 0.92,
+    "bottomH": 0.17,
+    "overall": 0
+  },
+  "decor": [
+    {
+      "kind": "noise",
+      "alpha": 0.022,
+      "density": 0.3,
+      "color": "fg",
+      "layer": "front"
+    }
+  ],
+  "prompt": "premium matte 3D miniature home scene, cream clay arch, deep red velvet armchair, sage green monstera, neutral warm grey studio background, soft directional light, sculptural, octane render, no text"
+}

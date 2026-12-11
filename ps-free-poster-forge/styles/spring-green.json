@@ -1,0 +1,149 @@
+{
+  "id": "spring-green",
+  "name": "春深墨绿",
+  "nameEn": "Spring Deep Green",
+  "aliases": [
+    "墨绿朱红",
+    "绿底红字",
+    "春深",
+    "spring-green"
+  ],
+  "desc": "墨绿深底 + 朱红超粗标题 + 半调网点与巨型圆环。把红配绿反过来打，在一排红色展位里最容易被看见。适合传播海报、朋友圈、异形展位。",
+  "tags": [
+    "家博会",
+    "春季展",
+    "传播海报",
+    "红配绿",
+    "潮流"
+  ],
+  "needsImage": false,
+  "tokens": {
+    "bg": "#0f3b2b",
+    "fg": "#fdf6e8",
+    "accent": "#e2452e",
+    "accent2": "#7fc99b",
+    "muted": "#b8d4c2"
+  },
+  "bgColor": {
+    "type": "linear",
+    "angle": 150,
+    "stops": [
+      [
+        0,
+        "#17553c"
+      ],
+      [
+        0.5,
+        "#10402e"
+      ],
+      [
+        1,
+        "#092a1e"
+      ]
+    ]
+  },
+  "fonts": {
+    "display": "庞门正道标题体2.0增强版",
+    "displayLatin": "HelveticaNeueLTPro-Blk",
+    "title": "庞门正道标题体2.0增强版",
+    "titleLatin": "HelveticaNeueLTPro-Blk",
+    "body": "SourceHanSansCN-Bold",
+    "bodyLatin": "HelveticaNeueLTPro-Bd",
+    "meta": "SourceHanSansCN-Regular",
+    "metaLatin": "HelveticaNeueLTPro-Roman",
+    "kicker": "HarmonyOSSansSC-Bold",
+    "kickerLatin": "HelveticaNeueLTPro-Bd",
+    "latin": "HelveticaNeueLTPro-Roman"
+  },
+  "tracking": {
+    "display": -12,
+    "kicker": 300,
+    "subtitle": 44,
+    "meta": 100,
+    "micro": 180,
+    "brand": 140,
+    "body": 40
+  },
+  "leading": {
+    "display": 1.06,
+    "subtitle": 1.58
+  },
+  "scale": {
+    "display": 0.138,
+    "kicker": 0.0145,
+    "meta": 0.0205,
+    "subtitle": 0.036,
+    "body": 0.024
+  },
+  "layout": {
+    "margin": 0.068,
+    "align": "left",
+    "footer": "split",
+    "columnWidth": 0.52,
+    "subWidth": 0.84,
+    "noImgWidth": 0.86,
+    "landscapeScale": 1.24,
+    "safeTop": 0.03,
+    "safeBottom": 0.048
+  },
+  "decor": [
+    {
+      "kind": "halftone",
+      "x": 0.56,
+      "y": 0,
+      "w": 0.52,
+      "h": 0.34,
+      "step": 0.017,
+      "r0": 0.1,
+      "r1": 0.42,
+      "alpha": 0.34,
+      "color": "accent",
+      "dir": "x"
+    },
+    {
+      "kind": "arc",
+      "x": 0.8,
+      "y": 0.24,
+      "r": 0.42,
+      "color": "accent2",
+      "alpha": 0.22,
+      "width": 2.4
+    },
+    {
+      "kind": "block",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 0.015,
+      "color": "accent"
+    },
+    {
+      "kind": "block",
+      "x": 0,
+      "y": 0.952,
+      "w": 1,
+      "h": 0.048,
+      "color": "accent"
+    },
+    {
+      "kind": "rule",
+      "anchorY": "aboveFooter",
+      "offsetY": -0.046,
+      "x0": 0.068,
+      "x1": 0.54,
+      "color": "accent2",
+      "alpha": 0.45,
+      "width": 2,
+      "fade": true
+    },
+    {
+      "kind": "noise",
+      "alpha": 0.06,
+      "density": 0.3,
+      "color": "fg",
+      "layer": "front"
+    }
+  ],
+  "prompt": "deep emerald green studio backdrop, vermilion red light streak, spring leaf shadow, dark moody premium, graphic circle, no text",
+  "titleAccent": true
+}

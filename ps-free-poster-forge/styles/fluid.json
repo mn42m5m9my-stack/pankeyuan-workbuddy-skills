@@ -1,0 +1,46 @@
+{
+  "id": "fluid",
+  "name": "渐变流体",
+  "nameEn": "Fluid Gradient",
+  "aliases": ["渐变", "流体", "fluid", "互联网", "saas", "科技渐变", "柔和"],
+  "desc": "紫粉蓝流光 + 柔和光斑 + 干净无衬线。不冷硬，偏友好。适合 SaaS、互联网产品、创投路演、年轻品牌。",
+  "tags": ["渐变", "互联网", "SaaS", "创投", "年轻品牌", "数字产品"],
+  "needsImage": false,
+  "tokens": {
+    "bg": "#1b1140",
+    "fg": "#ffffff",
+    "accent": "#ff7ac8",
+    "accent2": "#6a8bff",
+    "muted": "#d8cfe8"
+  },
+  "bgColor": {
+    "type": "linear",
+    "angle": 135,
+    "stops": [[0, "#3b1f6e"], [0.42, "#1f2a63"], [0.72, "#0f3b5c"], [1, "#1b1140"]]
+  },
+  "fonts": {
+    "display": "MiSans-Bold",
+    "displayLatin": "Brown-Bold",
+    "title": "MiSans-Bold",
+    "titleLatin": "Brown-Bold",
+    "body": "MiSans-Regular",
+    "bodyLatin": "Brown-Regular",
+    "meta": "MiSans-Regular",
+    "metaLatin": "Brown-Light",
+    "kicker": "MiSans-Medium",
+    "kickerLatin": "Brown-Light",
+    "latin": "Brown-Light"
+  },
+  "tracking": { "display": -12, "kicker": 260, "subtitle": 40, "meta": 90, "micro": 170, "brand": 140 },
+  "leading": { "display": 1.1, "subtitle": 1.78 },
+  "scale": { "display": 0.108, "kicker": 0.0148, "meta": 0.0225, "subtitle": 0.025 },
+  "layout": { "margin": 0.076, "align": "left", "footer": "split", "columnWidth": 0.47, "subWidth": 0.8 },
+  "textGlow": { "color": "#ff7ac8", "blur": 0.24 },
+  "decor": [
+    { "kind": "glow", "x": 0.78, "y": 0.16, "r": 0.7, "color": "accent", "alpha": 0.32 },
+    { "kind": "glow", "x": 0.16, "y": 0.62, "r": 0.62, "color": "accent2", "alpha": 0.3 },
+    { "kind": "glow", "x": 0.62, "y": 0.92, "r": 0.5, "color": "#5fe0d0", "alpha": 0.16 },
+    { "kind": "noise", "alpha": 0.045, "density": 0.25, "layer": "front" }
+  ],
+  "prompt": "abstract fluid gradient background, purple pink and blue aurora, soft blurred light blobs, smooth mesh gradient, modern saas aesthetic, no text"
+}

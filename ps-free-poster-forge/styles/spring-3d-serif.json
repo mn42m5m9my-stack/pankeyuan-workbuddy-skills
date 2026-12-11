@@ -1,0 +1,53 @@
+{
+  "id": "spring-3d-serif",
+  "name": "春日3D宋版",
+  "nameEn": "Spring 3D Serif",
+  "aliases": [
+    "3d宋",
+    "高级3d宋",
+    "3d衬线",
+    "spring-3d-serif"
+  ],
+  "extends": "spring-3d",
+  "desc": "同一套 3D 主视觉，标题换成思源宋体 + 大字距。更像生活方式品牌，柔一点，也更贵一点。",
+  "tags": [
+    "家博会",
+    "春季展",
+    "3D",
+    "高级",
+    "宋体"
+  ],
+  "fonts": {
+    "display": "SourceHanSerifSC-Bold",
+    "displayLatin": "BOD-B",
+    "title": "SourceHanSerifSC-Bold",
+    "titleLatin": "BOD-B",
+    "body": "SourceHanSansCN-Regular",
+    "bodyLatin": "HelveticaNeueLTPro-Roman",
+    "kicker": "SourceHanSansCN-Regular",
+    "kickerLatin": "HelveticaNeueLTPro-Roman"
+  },
+  "tracking": {
+    "display": 96,
+    "kicker": 360,
+    "subtitle": 140,
+    "meta": 130,
+    "micro": 240,
+    "brand": 220,
+    "body": 80
+  },
+  "leading": {
+    "display": 1.34,
+    "subtitle": 1.85
+  },
+  "scale": {
+    "display": 0.104,
+    "kicker": 0.0128,
+    "meta": 0.018,
+    "subtitle": 0.0215,
+    "body": 0.02
+  },
+  "tokens": {
+    "muted": "#4e5b52"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "keynote",
+  "name": "发布会立体",
+  "nameEn": "Keynote Stage",
+  "aliases": ["发布会", "keynote", "演讲", "舞台", "峰会", "产品发布", "年报"],
+  "desc": "深灰渐层 + 居中构图 + 中心聚光 + 几何细线。有舞台纵深和仪式感。适合产品发布、年度大会、颁奖、路演。",
+  "tags": ["发布会", "峰会", "产品发布", "颁奖", "路演", "年会"],
+  "needsImage": false,
+  "tokens": {
+    "bg": "#101216",
+    "fg": "#ffffff",
+    "accent": "#3d8bff",
+    "accent2": "#21e6a8",
+    "muted": "#9aa4b2"
+  },
+  "bgColor": {
+    "type": "linear",
+    "angle": 90,
+    "stops": [[0, "#171a20"], [0.45, "#101216"], [1, "#080a0d"]]
+  },
+  "fonts": {
+    "display": "HarmonyOSSansSC-Black",
+    "displayLatin": "DINNextW1G-Black",
+    "title": "HarmonyOSSansSC-Bold",
+    "titleLatin": "DINNextW1G-Black",
+    "body": "HarmonyOSSansSC-Regular",
+    "bodyLatin": "DIN-REGULAR",
+    "meta": "HarmonyOSSansSC-Regular",
+    "metaLatin": "DIN-Medium",
+    "kicker": "HarmonyOSSansSC-Medium",
+    "kickerLatin": "DIN-Medium",
+    "latin": "DIN-REGULAR"
+  },
+  "tracking": { "display": -12, "kicker": 360, "subtitle": 40, "meta": 130, "micro": 200, "brand": 180 },
+  "leading": { "display": 1.06, "subtitle": 1.8 },
+  "scale": { "display": 0.1, "kicker": 0.0145, "meta": 0.0215, "subtitle": 0.0245 },
+  "layout": { "margin": 0.082, "align": "center", "footer": "center", "columnWidth": 0.5, "subWidth": 0.78 },
+  "textGlow": { "color": "#3d8bff", "blur": 0.2 },
+  "decor": [
+    { "kind": "glow", "x": 0.5, "y": 0.36, "r": 0.72, "color": "accent", "alpha": 0.18 },
+    { "kind": "glow", "x": 0.5, "y": 0.9, "r": 0.5, "color": "accent2", "alpha": 0.1 },
+    { "kind": "grid", "step": 0.075, "alpha": 0.035, "width": 1 },
+    { "kind": "rule", "y": 0.135, "x0": 0.32, "x1": 0.68, "alpha": 0.5, "width": 1, "fade": true },
+    { "kind": "noise", "alpha": 0.05, "density": 0.26, "layer": "front" }
+  ],
+  "prompt": "dark keynote stage, spotlight beam from above, subtle blue volumetric haze, minimalist product on pedestal, cinematic, premium tech event, no text"
+}

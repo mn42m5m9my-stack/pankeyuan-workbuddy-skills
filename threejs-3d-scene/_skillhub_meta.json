@@ -1,0 +1,11 @@
+{
+  "name": "Three.js 3D 场景生成",
+  "installedAt": 1795499144315,
+  "source": "marketplace",
+  "version": "1.0.0",
+  "skillId": "skill_2099101739135963136",
+  "pay_mode": 0,
+  "description_zh": "自然语言描述生成 Three.js 3D 场景代码。当用户提到3D场景、Three.js、3D网页、WebGL、3D可视化、3D展示、三维场景、3D动画、3D效果、Web 3D，或想了解\"帮我做一个3D场景\"\"怎么用Three.js做3D\"\"生成3D网页\"\"3D产品展示怎么做\"\"帮我写Three.js代码\"时触发。不适用于Unity/Unreal游戏开发、纯3D建模（Blender/Maya）、WebGPU底层开发、VR/AR专用应用。",
+  "description_en": "AI-powered skill: Threejs 3D Scene. Three.js 3D 3D Three.js 3D WebGL 3D 3D 3D 3D Web 3D \" 3D \"\" Three.js 3D\"\" 3D \"\"3D \"\" Three.js \" Unity/Unreal 3D Blender/Maya WebGPU VR/AR",
+  "iconSource": "letter:auto"
+}

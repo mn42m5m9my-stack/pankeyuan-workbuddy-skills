@@ -1,0 +1,101 @@
+{
+  "id": "acid",
+  "name": "酸性实验",
+  "nameEn": "Acid Graphic",
+  "aliases": [
+    "酸性",
+    "acid",
+    "实验",
+    "荧光",
+    "潮流",
+    "地下",
+    "先锋"
+  ],
+  "desc": "荧光黄绿 + 极粗字 + 错位色块 + 斜纹。刺眼、反秩序、刻意不舒服。适合潮流品牌、音乐节、先锋艺术展。",
+  "tags": [
+    "酸性",
+    "潮流",
+    "音乐节",
+    "艺术展",
+    "先锋",
+    "街头"
+  ],
+  "needsImage": false,
+  "tokens": {
+    "bg": "#ccff00",
+    "fg": "#0a0a0a",
+    "accent": "#ff00a8",
+    "accent2": "#1a1aff",
+    "muted": "#2b2b2b"
+  },
+  "bgColor": "#ccff00",
+  "fonts": {
+    "display": "胡晓波男神体",
+    "displayLatin": "HelveticaNeueLTPro-Blk",
+    "title": "胡晓波男神体",
+    "titleLatin": "HelveticaNeueLTPro-Blk",
+    "body": "SourceHanSansCN-Medium",
+    "bodyLatin": "HelveticaNeueLTPro-Md",
+    "meta": "SourceHanSansCN-Medium",
+    "metaLatin": "HelveticaNeueLTPro-Md",
+    "kicker": "SourceHanSansCN-Medium",
+    "kickerLatin": "HelveticaNeueLTPro-Md",
+    "latin": "HelveticaNeueLTPro-Md"
+  },
+  "tracking": {
+    "display": -38,
+    "kicker": 200,
+    "subtitle": 10,
+    "meta": 40,
+    "micro": 160,
+    "brand": 60
+  },
+  "leading": {
+    "display": 0.96,
+    "subtitle": 1.55
+  },
+  "scale": {
+    "display": 0.135,
+    "kicker": 0.0155,
+    "meta": 0.022,
+    "subtitle": 0.024
+  },
+  "layout": {
+    "margin": 0.056,
+    "align": "left",
+    "footer": "split",
+    "columnWidth": 0.52,
+    "subWidth": 0.88
+  },
+  "decor": [
+    {
+      "kind": "block",
+      "x": 0.58,
+      "y": 0,
+      "w": 0.42,
+      "h": 0.16,
+      "color": "accent2",
+      "opacity": 90
+    },
+    {
+      "kind": "stripe",
+      "x": 0,
+      "y": 0.78,
+      "w": 1,
+      "h": 0.22,
+      "angle": -18,
+      "gap": 0.014,
+      "width": 3,
+      "alpha": 0.22,
+      "color": "fg"
+    },
+    {
+      "kind": "noise",
+      "alpha": 0.09,
+      "density": 0.45,
+      "layer": "front"
+    }
+  ],
+  "prompt": "acid graphic design background, fluorescent lime green, chrome liquid metal shapes, distorted typography grid, rave poster aesthetic, high contrast, no text",
+  "titleAccent": true
+}

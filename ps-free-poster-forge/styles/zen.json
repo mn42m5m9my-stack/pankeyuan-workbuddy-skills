@@ -1,0 +1,45 @@
+{
+  "id": "zen",
+  "name": "日式侘寂",
+  "nameEn": "Wabi Sabi Zen",
+  "aliases": ["侘寂", "日式", "禅", "zen", "和风", "茶道", "手作"],
+  "desc": "灰米底 + 极细宋体 + 一轮淡月 + 大片留白。安静到能听见呼吸。适合茶道、民宿、手作、香道、冥想。",
+  "tags": ["侘寂", "日式", "禅意", "茶", "民宿", "手作"],
+  "needsImage": false,
+  "tokens": {
+    "bg": "#e9e5dd",
+    "fg": "#23211d",
+    "accent": "#7d8a78",
+    "accent2": "#b9b2a4",
+    "muted": "#6e6a62"
+  },
+  "bgColor": {
+    "type": "linear",
+    "angle": 165,
+    "stops": [[0, "#eeebe4"], [0.6, "#e9e5dd"], [1, "#ddd8ce"]]
+  },
+  "fonts": {
+    "display": "SourceHanSerifSC-Light",
+    "displayLatin": "HelveticaNeueLTPro-Th",
+    "title": "SourceHanSerifSC-Light",
+    "titleLatin": "HelveticaNeueLTPro-Th",
+    "body": "SourceHanSerifSC-Light",
+    "bodyLatin": "HelveticaNeueLTPro-Lt",
+    "meta": "SourceHanSansCN-Light",
+    "metaLatin": "HelveticaNeueLTPro-Lt",
+    "kicker": "SourceHanSansCN-Light",
+    "kickerLatin": "HelveticaNeueLTPro-Lt",
+    "latin": "HelveticaNeueLTPro-Lt"
+  },
+  "tracking": { "display": 70, "kicker": 380, "subtitle": 80, "meta": 140, "micro": 240, "brand": 200 },
+  "leading": { "display": 1.4, "subtitle": 2.15 },
+  "scale": { "display": 0.072, "kicker": 0.0125, "meta": 0.018, "subtitle": 0.02 },
+  "layout": { "margin": 0.132, "align": "left", "footer": "split", "columnWidth": 0.44, "subWidth": 0.7 },
+  "decor": [
+    { "kind": "arc", "x": 0.74, "y": 0.2, "r": 0.15, "alpha": 0.4, "width": 1.4, "color": "accent" },
+    { "kind": "arc", "x": 0.74, "y": 0.2, "r": 0.152, "alpha": 0.18, "width": 6, "color": "accent" },
+    { "kind": "rule", "y": 0.72, "x0": 0.132, "x1": 0.3, "alpha": 0.45, "width": 1, "fade": false },
+    { "kind": "noise", "alpha": 0.05, "density": 0.3, "layer": "front" }
+  ],
+  "prompt": "japanese wabi sabi interior, soft diffused morning light, linen texture, single ceramic bowl, minimal, muted grey beige palette, film photography, no text"
+}

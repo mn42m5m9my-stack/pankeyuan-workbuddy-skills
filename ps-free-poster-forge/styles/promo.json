@@ -1,0 +1,125 @@
+{
+  "id": "promo",
+  "name": "营销大字报",
+  "nameEn": "Promo Big Type",
+  "aliases": [
+    "促销",
+    "营销",
+    "大字报",
+    "电商",
+    "promo",
+    "招商",
+    "门店",
+    "大促"
+  ],
+  "desc": "满版红 + 顶格超粗黑 + 黄底强调。信息密度高、字号极大、三米外能读清。适合电商大促、门店、招商、开业。",
+  "tags": [
+    "促销",
+    "电商",
+    "门店",
+    "招商",
+    "开业",
+    "大促"
+  ],
+  "needsImage": false,
+  "tokens": {
+    "bg": "#e4002b",
+    "fg": "#ffffff",
+    "accent": "#ffe14d",
+    "accent2": "#7a0016",
+    "muted": "#ffd6dd"
+  },
+  "bgColor": {
+    "type": "linear",
+    "angle": 90,
+    "stops": [
+      [
+        0,
+        "#f01434"
+      ],
+      [
+        0.55,
+        "#e4002b"
+      ],
+      [
+        1,
+        "#c00023"
+      ]
+    ]
+  },
+  "fonts": {
+    "display": "方正超粗黑简体",
+    "displayLatin": "Impact",
+    "title": "方正超粗黑简体",
+    "titleLatin": "Impact",
+    "body": "SourceHanSansCN-Bold",
+    "bodyLatin": "HelveticaNeueLTPro-Bd",
+    "meta": "SourceHanSansCN-Bold",
+    "metaLatin": "HelveticaNeueLTPro-Bd",
+    "kicker": "SourceHanSansCN-Bold",
+    "kickerLatin": "HelveticaNeueLTPro-Bd",
+    "latin": "HelveticaNeueLTPro-Bd"
+  },
+  "tracking": {
+    "display": -34,
+    "kicker": 140,
+    "subtitle": 20,
+    "meta": 50,
+    "micro": 110,
+    "brand": 70,
+    "body": 30
+  },
+  "leading": {
+    "display": 0.98,
+    "subtitle": 1.55
+  },
+  "scale": {
+    "display": 0.155,
+    "kicker": 0.0165,
+    "meta": 0.0255,
+    "subtitle": 0.027
+  },
+  "layout": {
+    "margin": 0.052,
+    "align": "left",
+    "footer": "split",
+    "columnWidth": 0.52,
+    "subWidth": 0.9
+  },
+  "decor": [
+    {
+      "kind": "halftone",
+      "x": 0.5,
+      "y": 0,
+      "w": 0.5,
+      "h": 0.28,
+      "step": 0.018,
+      "r1": 0.45,
+      "alpha": 0.35,
+      "color": "accent",
+      "dir": "x"
+    },
+    {
+      "kind": "stripe",
+      "x": 0,
+      "y": 0.86,
+      "w": 1,
+      "h": 0.14,
+      "angle": 12,
+      "gap": 0.016,
+      "width": 6,
+      "alpha": 0.16,
+      "color": "fg"
+    },
+    {
+      "kind": "block",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 0.012,
+      "color": "accent"
+    }
+  ],
+  "prompt": "red promotional background, bold diagonal yellow stripes, high impact commercial graphic, glossy, festive, no text",
+  "titleAccent": true
+}

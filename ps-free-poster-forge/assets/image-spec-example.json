@@ -1,0 +1,69 @@
+{
+  "name": "海报拆层",
+  "image": "./source.jpg",
+  "background": {
+    "mode": "row-gradient",
+    "selector": "saturated-red",
+    "smooth": 20
+  },
+  "reference": true,
+  "blocks": [
+    {
+      "id": "01",
+      "name": "品牌标识",
+      "roi": [20, 20, 200, 82],
+      "mask": "white",
+      "minArea": 6,
+      "grow": 2,
+      "fill": "nearest",
+      "text": "品牌名",
+      "font": "MicrosoftYaHei-Bold",
+      "fontSize": 22,
+      "color": "#FFFFFF",
+      "textAt": [24, 52]
+    },
+    {
+      "id": "02",
+      "name": "巨型主标题",
+      "roi": [100, 75, 900, 450],
+      "mask": "pale",
+      "minArea": 2000,
+      "close": 3,
+      "grow": 1,
+      "text": "开展",
+      "font": "MicrosoftYaHei-Bold",
+      "fontSize": 330,
+      "color": "#FFF6F2",
+      "textAt": [120, 400]
+    },
+    {
+      "id": "03",
+      "name": "日期胶囊",
+      "roi": [340, 763, 660, 860],
+      "mask": "capsule",
+      "minArea": 250,
+      "close": 4,
+      "grow": 2,
+      "fill": "nearest",
+      "text": "11/6-8",
+      "font": "Arial-Black",
+      "fontSize": 62,
+      "color": "#E2231A",
+      "textAt": [400, 830]
+    },
+    {
+      "id": "04",
+      "name": "地点信息",
+      "roi": [428, 1212, 572, 1305],
+      "mask": "white",
+      "minArea": 6,
+      "grow": 2,
+      "fill": "nearest",
+      "text": "上海",
+      "font": "MicrosoftYaHei-Bold",
+      "fontSize": 38,
+      "color": "#FFFFFF",
+      "textAt": [440, 1260]
+    }
+  ]
+}

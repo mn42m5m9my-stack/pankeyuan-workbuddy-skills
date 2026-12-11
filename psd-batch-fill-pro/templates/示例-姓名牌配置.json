@@ -1,0 +1,14 @@
+{
+  "_说明": "Illustrator .ai 批量姓名牌示例。把三个路径换成你自己的文件；matchContent 必须是模板里那个文本框的原内容，from 是表格列名。",
+  "template": "模板/姓名牌.ai",
+  "xlsx": "名单.xlsx",
+  "out": "输出/姓名牌_批量.ai",
+  "fields": [
+    {"matchContent": "张三", "from": "姓名", "maxWidth": 200},
+    {"matchContent": "示例事业部", "from": "事业部", "maxWidth": 120}
+  ],
+  "blankAs": ["/", "-", "无"],
+  "cols": 6,
+  "gap": 30,
+  "naming": "{姓名}"
+}

@@ -1,0 +1,184 @@
+{
+  "name": "海报主视觉",
+  "width": 1080,
+  "height": 1440,
+  "dpi": 300,
+  "bgColor": "0B0F16",
+  "bg": null,
+  "bgFit": "width",
+  "bgOffsetX": 0,
+  "bgOffsetY": 0,
+  "scrim": null,
+  "variants": [
+    {"name": "3x4", "width": 1080, "height": 1440},
+    {"name": "1x1", "width": 1080, "height": 1080},
+    {"name": "9x16", "width": 1080, "height": 1920},
+    {"name": "16x9", "width": 1920, "height": 1080, "bgFit": "cover"}
+  ],
+  "psdOut": "output/poster.psd",
+  "pngOut": "output/poster.png",
+  "layers": [
+    {
+      "type": "paint",
+      "name": "装饰_内边框",
+      "group": "装饰层",
+      "ops": [
+        {
+          "op": "rect",
+          "x": 56,
+          "y": 56,
+          "w": 968,
+          "h": 1328,
+          "stroke": "C9A24B",
+          "width": 1,
+          "opacity": 0.34
+        },
+        {
+          "op": "dots",
+          "x": 56,
+          "y": 56,
+          "w": 968,
+          "h": 120,
+          "step": 28,
+          "r": 1.1,
+          "color": "C9A24B",
+          "opacity": 0.12
+        }
+      ]
+    },
+    {
+      "name": "顶标_年份城市",
+      "group": "文字层",
+      "text": "2026 SHANGHAI",
+      "font": "SourceHanSansCN-Medium",
+      "size": 20,
+      "x": 107,
+      "y": 106,
+      "color": "9AA5B1",
+      "tracking": 260
+    },
+    {
+      "name": "顶标_届数",
+      "text": "第 12 届",
+      "font": "SourceHanSansCN-Regular",
+      "size": 19,
+      "x": 992,
+      "y": 104,
+      "color": "7A8595",
+      "tracking": 200,
+      "align": "right",
+      "group": "文字层"
+    },
+    {
+      "name": "英文小标",
+      "text": "HOME & LIVING EXPO",
+      "font": "SourceHanSansCN-Bold",
+      "size": 21,
+      "x": 88,
+      "y": 204,
+      "color": "C9A24B",
+      "tracking": 440,
+      "group": "文字层"
+    },
+    {
+      "name": "主标题_行1",
+      "text": "国际家居",
+      "font": "SourceHanSerifSC-Bold",
+      "size": 96,
+      "x": 88,
+      "y": 336,
+      "color": "FFFFFF",
+      "tracking": 20,
+      "group": "文字层"
+    },
+    {
+      "name": "主标题_行2_金",
+      "text": "生活",
+      "font": "SourceHanSerifSC-Bold",
+      "size": 96,
+      "x": 88,
+      "y": 455,
+      "color": "E8C97A",
+      "tracking": 20,
+      "group": "文字层"
+    },
+    {
+      "name": "主标题_行2_白",
+      "text": "博览会",
+      "font": "SourceHanSerifSC-Bold",
+      "size": 96,
+      "x": 283.8,
+      "y": 455,
+      "color": "FFFFFF",
+      "tracking": 20,
+      "group": "文字层"
+    },
+    {
+      "type": "rect",
+      "name": "装饰线_标题下",
+      "x": 88,
+      "y": 527,
+      "w": 104,
+      "h": 2,
+      "color": "C9A24B",
+      "opacity": 72,
+      "group": "装饰层"
+    },
+    {
+      "name": "副标",
+      "text": "以生活之名 · 重构家的想象",
+      "font": "SourceHanSansCN-Light",
+      "size": 26,
+      "x": 88,
+      "y": 577,
+      "color": "C8CFD8",
+      "tracking": 160,
+      "group": "文字层"
+    },
+    {
+      "type": "rect",
+      "name": "装饰线_底部",
+      "x": 88,
+      "y": 1160,
+      "w": 904,
+      "h": 1,
+      "color": "C9A24B",
+      "opacity": 34,
+      "group": "装饰层"
+    },
+    {
+      "name": "日期",
+      "text": "2026.11.15 — 11.17",
+      "font": "HarmonyOS_Sans_SC_Light",
+      "size": 78,
+      "x": 88,
+      "y": 1276,
+      "color": "FFFFFF",
+      "tracking": 40,
+      "group": "文字层"
+    },
+    {
+      "name": "地点",
+      "text": "国家会展中心（上海）· 5.1H 馆",
+      "font": "SourceHanSansCN-Regular",
+      "size": 26,
+      "x": 88,
+      "y": 1348,
+      "color": "D5DBE3",
+      "tracking": 100,
+      "group": "文字层"
+    },
+    {
+      "name": "主办",
+      "text": "<COMPANY> · 主办",
+      "font": "SourceHanSansCN-Regular",
+      "size": 20,
+      "x": 992,
+      "y": 1346,
+      "color": "8A93A0",
+      "tracking": 180,
+      "align": "right",
+      "group": "文字层"
+    }
+  ]
+}

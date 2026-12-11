@@ -1,0 +1,105 @@
+{
+  "id": "pop",
+  "name": "波普孟菲斯",
+  "nameEn": "Pop Memphis",
+  "aliases": [
+    "波普",
+    "孟菲斯",
+    "pop",
+    "撞色",
+    "年轻",
+    "快闪",
+    "复古波普"
+  ],
+  "desc": "亮黄底 + 超粗黑体 + 半调网点 + 撞色。热闹、直给、有劲儿。适合快闪店、市集、校园活动、年轻向品牌。",
+  "tags": [
+    "波普",
+    "快闪",
+    "市集",
+    "校园",
+    "年轻",
+    "潮玩"
+  ],
+  "needsImage": false,
+  "tokens": {
+    "bg": "#ffd93d",
+    "fg": "#111111",
+    "accent": "#ff3b30",
+    "accent2": "#2f6bff",
+    "muted": "#3a3a3a"
+  },
+  "bgColor": "#ffd93d",
+  "fonts": {
+    "display": "庞门正道标题体2.0增强版",
+    "displayLatin": "Impact",
+    "title": "庞门正道标题体2.0增强版",
+    "titleLatin": "Impact",
+    "body": "SourceHanSansCN-Medium",
+    "bodyLatin": "HelveticaNeueLTPro-Bd",
+    "meta": "SourceHanSansCN-Bold",
+    "metaLatin": "HelveticaNeueLTPro-Bd",
+    "kicker": "SourceHanSansCN-Bold",
+    "kickerLatin": "HelveticaNeueLTPro-Bd",
+    "latin": "HelveticaNeueLTPro-Bd"
+  },
+  "tracking": {
+    "display": 0,
+    "kicker": 160,
+    "subtitle": 25,
+    "meta": 60,
+    "micro": 120,
+    "brand": 80
+  },
+  "leading": {
+    "display": 1,
+    "subtitle": 1.62
+  },
+  "scale": {
+    "display": 0.128,
+    "kicker": 0.0158,
+    "meta": 0.0235,
+    "subtitle": 0.0255
+  },
+  "layout": {
+    "margin": 0.066,
+    "align": "left",
+    "footer": "split",
+    "columnWidth": 0.48,
+    "subWidth": 0.84
+  },
+  "decor": [
+    {
+      "kind": "halftone",
+      "x": 0.56,
+      "y": 0,
+      "w": 0.44,
+      "h": 0.34,
+      "step": 0.016,
+      "r1": 0.46,
+      "alpha": 0.4,
+      "color": "accent",
+      "dir": "x"
+    },
+    {
+      "kind": "dots",
+      "x": 0.06,
+      "y": 0.72,
+      "w": 0.2,
+      "h": 0.1,
+      "step": 0.026,
+      "r": 3.2,
+      "alpha": 0.32,
+      "color": "accent2"
+    },
+    {
+      "kind": "block",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 0.011,
+      "color": "fg"
+    }
+  ],
+  "prompt": "bright yellow pop art background, bold geometric shapes, halftone dots, red and blue accents, memphis design, flat vector, playful, no text",
+  "titleAccent": true
+}

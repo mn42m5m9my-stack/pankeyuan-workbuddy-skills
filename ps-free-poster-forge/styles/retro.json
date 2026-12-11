@@ -1,0 +1,45 @@
+{
+  "id": "retro",
+  "name": "复古怀旧",
+  "nameEn": "Retro Print",
+  "aliases": ["复古", "怀旧", "retro", "牛皮纸", "老字号", "民国", "唱片"],
+  "desc": "牛皮纸底 + 书法标题 + 半调网点 + 双线框。旧印刷的温润感。适合复古市集、老字号、唱片、黑胶、展陈。",
+  "tags": ["复古", "老字号", "唱片", "市集", "展陈", "怀旧"],
+  "needsImage": false,
+  "tokens": {
+    "bg": "#d9c3a5",
+    "fg": "#2b1d12",
+    "accent": "#a63d2a",
+    "accent2": "#4a5d3a",
+    "muted": "#6b5442"
+  },
+  "bgColor": {
+    "type": "linear",
+    "angle": 160,
+    "stops": [[0, "#e0cbaa"], [0.5, "#d9c3a5"], [1, "#c9b08f"]]
+  },
+  "fonts": {
+    "display": "方正字迹惊鸿体",
+    "displayLatin": "BOD-B",
+    "title": "SourceHanSerifSC-Heavy",
+    "titleLatin": "BOD-B",
+    "body": "SourceHanSerifSC-Regular",
+    "bodyLatin": "Georgia",
+    "meta": "SourceHanSansCN-Regular",
+    "metaLatin": "Georgia",
+    "kicker": "SourceHanSerifSC-Regular",
+    "kickerLatin": "BOD-R",
+    "latin": "Georgia"
+  },
+  "tracking": { "display": 24, "kicker": 240, "subtitle": 35, "meta": 80, "micro": 160, "brand": 120 },
+  "leading": { "display": 1.16, "subtitle": 1.85 },
+  "scale": { "display": 0.104, "kicker": 0.0142, "meta": 0.021, "subtitle": 0.0238 },
+  "layout": { "margin": 0.088, "align": "center", "footer": "center", "columnWidth": 0.48, "subWidth": 0.8 },
+  "decor": [
+    { "kind": "frame", "inset": 0.032, "alpha": 0.45, "width": 2.4, "color": "fg" },
+    { "kind": "frame", "inset": 0.044, "alpha": 0.3, "width": 0.9, "color": "fg" },
+    { "kind": "halftone", "x": 0.0, "y": 0.72, "w": 0.34, "h": 0.28, "step": 0.016, "r1": 0.44, "alpha": 0.3, "color": "accent", "dir": "x" },
+    { "kind": "noise", "alpha": 0.11, "density": 0.4, "color": "fg", "layer": "front" }
+  ],
+  "prompt": "vintage 1950s print advertisement, aged kraft paper texture, halftone offset printing grain, muted sepia and rust red palette, no text"
+}

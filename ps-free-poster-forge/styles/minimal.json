@@ -1,0 +1,38 @@
+{
+  "id": "minimal",
+  "name": "极简留白",
+  "nameEn": "Minimal Whitespace",
+  "aliases": ["极简", "留白", "简约", "minimal", "性冷淡"],
+  "desc": "大留白 + 细字 + 一条分割线。靠排版本身说话，不加任何多余的东西。适合高端品牌、艺术展、地产、建筑。",
+  "tags": ["极简", "高端", "艺术展", "地产", "建筑", "品牌"],
+  "needsImage": false,
+  "tokens": {
+    "bg": "#f5f3ee",
+    "fg": "#171614",
+    "accent": "#8a7f6f",
+    "accent2": "#b8ac98",
+    "muted": "#6b655e"
+  },
+  "bgColor": "#f5f3ee",
+  "fonts": {
+    "display": "SourceHanSansCN-Light",
+    "displayLatin": "HelveticaNeueLTPro-Lt",
+    "title": "SourceHanSansCN-Light",
+    "titleLatin": "HelveticaNeueLTPro-Lt",
+    "body": "SourceHanSansCN-Light",
+    "bodyLatin": "HelveticaNeueLTPro-Lt",
+    "meta": "SourceHanSansCN-Regular",
+    "metaLatin": "HelveticaNeueLTPro-Roman",
+    "kicker": "SourceHanSansCN-Regular",
+    "kickerLatin": "HelveticaNeueLTPro-Roman",
+    "latin": "HelveticaNeueLTPro-Lt"
+  },
+  "tracking": { "display": 55, "kicker": 260, "subtitle": 55, "meta": 90, "micro": 200, "brand": 130 },
+  "leading": { "display": 1.32, "subtitle": 2.0 },
+  "scale": { "display": 0.08, "kicker": 0.0138, "meta": 0.0205, "subtitle": 0.0225, "body": 0.018 },
+  "layout": { "margin": 0.115, "align": "left", "footer": "split", "columnWidth": 0.44, "subWidth": 0.72 },
+  "decor": [
+    { "kind": "rule", "anchorY": "aboveFooter", "offsetY": -0.05, "x0": 0.115, "x1": 0.885, "alpha": 0.22, "width": 1, "fade": false }
+  ],
+  "prompt": "minimalist architecture interior, soft natural daylight, warm off-white walls, single object, huge negative space, muted beige palette, fine art photography, no text"
+}

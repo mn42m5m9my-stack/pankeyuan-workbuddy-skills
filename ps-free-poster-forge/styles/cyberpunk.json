@@ -1,0 +1,134 @@
+{
+  "id": "cyberpunk",
+  "name": "赛博霓虹",
+  "nameEn": "Cyber Neon",
+  "aliases": [
+    "赛博",
+    "赛博朋克",
+    "霓虹",
+    "cyberpunk",
+    "neon",
+    "故障",
+    "电子"
+  ],
+  "desc": "近黑底 + 品红青双色光 + 扫描线。高饱和、强反差、有电流感。适合电音节、游戏、潮流活动、夜经济。",
+  "tags": [
+    "赛博",
+    "电音",
+    "游戏",
+    "潮流",
+    "夜店",
+    "漫展"
+  ],
+  "needsImage": false,
+  "tokens": {
+    "bg": "#07060d",
+    "fg": "#ffffff",
+    "accent": "#ff2e88",
+    "accent2": "#00f0ff",
+    "muted": "#9a8fb0"
+  },
+  "bgColor": {
+    "type": "linear",
+    "angle": 120,
+    "stops": [
+      [
+        0,
+        "#06050b"
+      ],
+      [
+        0.5,
+        "#0d0718"
+      ],
+      [
+        1,
+        "#120a1f"
+      ]
+    ]
+  },
+  "fonts": {
+    "display": "优设标题黑",
+    "displayLatin": "Impact",
+    "title": "优设标题黑",
+    "titleLatin": "Impact",
+    "body": "MiSans-Regular",
+    "bodyLatin": "DIN-REGULAR",
+    "meta": "MiSans-Regular",
+    "metaLatin": "DIN-Medium",
+    "kicker": "MiSans-Regular",
+    "kickerLatin": "DIN-Medium",
+    "latin": "DIN-REGULAR"
+  },
+  "tracking": {
+    "display": -8,
+    "kicker": 320,
+    "subtitle": 50,
+    "meta": 120,
+    "micro": 200,
+    "brand": 160
+  },
+  "leading": {
+    "display": 1.02,
+    "subtitle": 1.7
+  },
+  "scale": {
+    "display": 0.12,
+    "kicker": 0.0152,
+    "meta": 0.0235,
+    "subtitle": 0.0255
+  },
+  "layout": {
+    "margin": 0.062,
+    "align": "left",
+    "footer": "split",
+    "columnWidth": 0.48,
+    "subWidth": 0.82
+  },
+  "textGlow": {
+    "color": "#ff2e88",
+    "blur": 0.3
+  },
+  "decor": [
+    {
+      "kind": "glow",
+      "x": 0.88,
+      "y": 0.1,
+      "r": 0.62,
+      "color": "accent",
+      "alpha": 0.24
+    },
+    {
+      "kind": "glow",
+      "x": 0.08,
+      "y": 0.4,
+      "r": 0.48,
+      "color": "accent2",
+      "alpha": 0.2
+    },
+    {
+      "kind": "stripe",
+      "x": 0,
+      "y": 0,
+      "w": 0.1,
+      "h": 1,
+      "angle": 22,
+      "gap": 0.011,
+      "alpha": 0.09,
+      "color": "accent"
+    },
+    {
+      "kind": "scan",
+      "gap": 0.0032,
+      "alpha": 0.055,
+      "layer": "front"
+    },
+    {
+      "kind": "noise",
+      "alpha": 0.075,
+      "density": 0.42,
+      "layer": "front"
+    }
+  ],
+  "prompt": "cyberpunk night city street, neon magenta and cyan signs, rain reflections, volumetric fog, futuristic, blade runner mood, cinematic, no text",
+  "titleAccent": true
+}

@@ -1,0 +1,100 @@
+{
+  "id": "editorial",
+  "name": "杂志编辑",
+  "nameEn": "Editorial",
+  "aliases": [
+    "杂志",
+    "编辑",
+    "刊物",
+    "editorial",
+    "报纸",
+    "人文"
+  ],
+  "desc": "宋体标题 + 细栏线 + 编号体系。有目录感和阅读节奏。适合品牌手册、人物访谈、年度报告、文化艺术活动。",
+  "tags": [
+    "杂志",
+    "编辑",
+    "文化",
+    "艺术",
+    "年度报告",
+    "品牌手册"
+  ],
+  "needsImage": false,
+  "tokens": {
+    "bg": "#fbf9f4",
+    "fg": "#17140f",
+    "accent": "#b23a2b",
+    "accent2": "#3d5a4c",
+    "muted": "#5c554a"
+  },
+  "bgColor": "#fbf9f4",
+  "fonts": {
+    "display": "SourceHanSerifSC-Bold",
+    "displayLatin": "HelveticaNeueLTPro-Bd",
+    "title": "SourceHanSerifSC-Bold",
+    "titleLatin": "HelveticaNeueLTPro-Bd",
+    "body": "SourceHanSerifSC-Regular",
+    "bodyLatin": "HelveticaNeueLTPro-Roman",
+    "meta": "SourceHanSansCN-Regular",
+    "metaLatin": "HelveticaNeueLTPro-Roman",
+    "kicker": "SourceHanSansCN-Medium",
+    "kickerLatin": "HelveticaNeueLTPro-Md",
+    "latin": "HelveticaNeueLTPro-Roman"
+  },
+  "tracking": {
+    "display": 8,
+    "kicker": 300,
+    "subtitle": 30,
+    "meta": 70,
+    "micro": 150,
+    "brand": 120
+  },
+  "leading": {
+    "display": 1.22,
+    "subtitle": 1.9
+  },
+  "scale": {
+    "display": 0.098,
+    "kicker": 0.0142,
+    "meta": 0.0215,
+    "subtitle": 0.0248
+  },
+  "layout": {
+    "margin": 0.088,
+    "align": "left",
+    "footer": "split",
+    "columnWidth": 0.49,
+    "subWidth": 0.82
+  },
+  "decor": [
+    {
+      "kind": "rule",
+      "y": 0.132,
+      "x0": 0.088,
+      "x1": 0.912,
+      "alpha": 0.42,
+      "width": 1.5,
+      "fade": false
+    },
+    {
+      "kind": "rule",
+      "y": 0.795,
+      "x0": 0.088,
+      "x1": 0.912,
+      "alpha": 0.42,
+      "width": 1.5,
+      "fade": false
+    },
+    {
+      "kind": "dots",
+      "x": 0.088,
+      "y": 0.755,
+      "w": 0.14,
+      "h": 0.012,
+      "step": 0.0072,
+      "r": 1.3,
+      "alpha": 0.35
+    }
+  ],
+  "prompt": "editorial magazine spread photography, warm paper texture, natural window light, muted earth tones, shallow depth of field, fine grain, no text"
+}
