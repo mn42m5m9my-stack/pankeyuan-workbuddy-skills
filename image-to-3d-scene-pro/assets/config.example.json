@@ -1,0 +1,20 @@
+{
+  "_note": "路径全部改成绝对路径。jobs 里一行一个场景；image 可留空（跳过像素量测与预览迭代）。",
+  "base_skill": "<USER_HOME>/.workbuddy/skills/image-to-3d-scene",
+  "out": "<USER_HOME>/AppData/Local/Temp/i3d_pro_out",
+  "jobs": [
+    {
+      "name": "展台A",
+      "scene": "<USER_HOME>/.workbuddy/skills/image-to-3d-scene/assets/scene.example.json",
+      "image": ""
+    }
+  ],
+  "targets": ["c4d", "blender"],
+  "gui": false,
+  "c4d_gui_launch": false,
+  "preview": true,
+  "iterations": 2,
+  "samples": 16,
+  "timeout_sec": 180,
+  "smoke_timeout": 20
+}

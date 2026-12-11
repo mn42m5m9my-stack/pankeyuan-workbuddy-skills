@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "browser": {
+    "name": "Chrome",
+    "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "note": "用户 2026-11-12 明确：操作用谷歌浏览器。start_chrome.py 默认探测 Chrome；若误用 Edge，用 setup_chrome.py --path 指定上述路径"
+  },
+  "cdp_skill_dir": "C:\\Users\\panke\\.workbuddy\\skills\\browser-automation-cdp",
+  "cdp_port": 9222,
+  "backend": {
+    "url": "http://huaxia.ihuamo.cn/login",
+    "goods_manage_url_candidate": "http://huaxia.ihuamo.cn/Center/Goods/GoodsManage",
+    "candidate_status": "域名由用户 11-13 确认；具体商品管理路径来自录屏，登录后需从实际菜单跳转核实",
+    "url_marker": "ihuamo.cn",
+    "source": "用户 2026-11-13 14:34 明确提供：http://huaxia.ihuamo.cn/login",
+    "status": "LOGIN_URL_CONFIRMED",
+    "list_page_marker": "商品管理",
+    "login_required": true,
+    "login_mode": "manual",
+    "login_note": "用户明确：每次运行由本人手动登录；脚本不保存账号密码，未登录时只轮询等待并提示"
+  },
+  "run_policy": {
+    "dry_run": true,
+    "commit_requires": ["--commit", "--confirm 提交"],
+    "note": "默认只填表+截图，绝不点提交；必须显式 --commit 且确认词为『提交』才写库",
+    "max_items_first_run": 1,
+    "stop_on_missing": true,
+    "stop_on_ambiguous_image": true,
+    "stop_on_selector_failure": true,
+    "login_wait_seconds": 300
+  },
+  "image_rules": {
+    "match_by": "product_name_contains",
+    "extensions": [".jpg", ".jpeg", ".png", ".gif", ".webp"],
+    "ambiguous_status": "AMBIGUOUS",
+    "prefer": "plain_over_hd",
+    "exclude_suffix": ["_高清", "_hd"],
+    "prefer_note": "用户 2026-11-12 确认：同一商品同时命中普通版(800x800)与 _高清 派生版时，用普通版。排除 _高清/_hd 后若仍多张，一律停下问",
+    "window_image_spec": "jpg/gif ≤2Mb，建议宽度750（录屏弹窗提示）",
+    "detail_image_spec": "jpg/gif ≤5Mb，建议宽度750（录屏弹窗提示）",
+    "video_spec": "≤20mb，建议宽高比16:9",
+    "notify_remark_max_chars": 20
+  },
+  "runtime_this_run": {
+    "城市": "广州",
+    "展届": "第48届（2027-03-05 ~ 03-07）",
+    "note": "用户 2026-11-12 确认的本次取值；每次运行仍应在 --values 或运行时参数里显式指定，避免跨届错录"
+  },
+  "fixed_values": {
+    "购买方式": "免费预约",
+    "库存": 100,
+    "已售卖初始值": 1,
+    "source": "用户 2026-11-12 明确确认的固定值，不是猜测"
+  },
+  "paths": {
+    "selectors": "config/selectors.json",
+    "dom_dump": "config/_dom_dump.json",
+    "note": "selectors.json 由 calibrate.py 在真实页面生成；未生成前按可见文本定位，失败即停下 dump"
+  }
+}

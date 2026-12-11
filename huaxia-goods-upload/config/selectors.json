@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-11-13 14:55",
+  "source": "真实页面 dump（http://huaxia.ihuamo.cn/mkCenter/goodsManage → 创建 → 新增商品）",
+  "page_url": "http://huaxia.ihuamo.cn/mkCenter/goodsManage",
+  "container": ".ant-modal",
+  "container_why": "列表页筛选框与弹窗使用相同 control-ref id（实测 #control-ref_cityId 命中 2 个），必须限定 .ant-modal 才不会把值填到筛选栏",
+  "fields": {
+    "城市": ".ant-modal #control-ref_cityId",
+    "展届": ".ant-modal #control-ref_activityId",
+    "商户名称": ".ant-modal #control-ref_supplierId",
+    "商品名称": ".ant-modal #control-ref_prerogativeName",
+    "商品描述": ".ant-modal #control-ref_description",
+    "商品型号": ".ant-modal #control-ref_modelNumber",
+    "营销文案": ".ant-modal #control-ref_marketContent",
+    "价格标签": ".ant-modal #control-ref_priceTag",
+    "市场价格": ".ant-modal #control-ref_marketPrice",
+    "销售价格": ".ant-modal #control-ref_exclusivePrice",
+    "库存": ".ant-modal #control-ref_stockCount",
+    "显示库存": ".ant-modal #control-ref_displayStockCount",
+    "已售卖初始值": ".ant-modal #control-ref_addSoldCount",
+    "上下架时间": ".ant-modal #control-ref_getDate",
+    "使用时间": ".ant-modal #control-ref_useDate",
+    "排序": ".ant-modal #control-ref_sort",
+    "服务保障说明": ".ant-modal #control-ref_deliveryRemarks",
+    "小程序服务通知备注": ".ant-modal #control-ref_messageRemark"
+  },
+  "price_unit_selectors": [".ant-modal #control-ref_priceUnit"],
+  "real_dropdown_options": {
+    "城市": ["广州", "东莞", "中山", "佛山", "潮州"],
+    "展届": [
+      "第48届（2027-03-05 ~ 03-07）",
+      "第47届（2026-11-14 ~ 11-16）",
+      "第46届（2026-08-28 ~ 08-30）",
+      "第45届（2026-06-26 ~ 06-28）",
+      "第44届（2026-05-01 ~ 05-03）",
+      "第43届（2026-03-13 ~ 03-15）",
+      "第42届（2025-12-12 ~ 12-14）",
+      "第41届（2025-10-31 ~ 11-02）",
+      "第40届（2025-09-19 ~ 09-21）",
+      "第39届（2025-06-27 ~ 06-29）"
+    ],
+    "source": "2026-11-13 真实页面下拉选项 dump"
+  },
+  "system_defaults_verified": {
+    "营销文案": "特价爆品",
+    "价格标签": "家博价",
+    "服务保障说明": "提货方式：商家直发，无需自提，轻松到家",
+    "小程序服务通知备注": "点击查看您专属爆品，到<BRAND_A>更省钱",
+    "价格单位": "元/套"
+  },
+  "buttons": {
+    "create": "创建",
+    "dialog_title": "新增商品",
+    "submit": "提 交",
+    "cancel": "取 消"
+  },
+  "file_inputs": {
+    "橱窗图": 0,
+    "note": "页面共 6 个 input[type=file]，DOM 顺序第 0 个位于商品型号之后、营销文案之前，对应橱窗图"
+  },
+  "extra_fields_not_in_video": ["显示库存"],
+  "radio_note": "购买方式两个 radio：value=3 免费预约（DOM 靠前）、value=1 订金支付"
+}

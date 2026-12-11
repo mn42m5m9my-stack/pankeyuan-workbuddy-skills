@@ -1,0 +1,11 @@
+{
+  "name": "WorkBuddy 每日签到领积分",
+  "installedAt": 1793063299673,
+  "source": "marketplace",
+  "version": "1.0.0",
+  "skillId": "skill_2098617391741739008",
+  "pay_mode": 0,
+  "description_zh": "领取 WorkBuddy 每日积分（Buddy加油站 / 今日礼包签到）。当用户说“帮我签到”“领一下今日积分”“今天签到领了吗”“以后每天自动领积分”“设置每天自动签到”，或提到 WorkBuddy 积分不够、断签、连续签到天数时使用。通过本机登录态直接调用官方签到接口，幂等、不碰界面、无需扫码。",
+  "description_en": "Claim WorkBuddy daily points (Buddy Gas Station check-in). Use when the user says 'check me in', 'claim today's points', 'did I check in today', 'set up automatic daily point claiming', or mentions running low on WorkBuddy points, breaking a check-in streak, or consecutive check-in days. Calls the official check-in API directly with the locally stored login token: idempotent, no UI automation, no QR scan.",
+  "iconSource": "letter:auto"
+}

@@ -1,0 +1,88 @@
+{
+  "schema": "i3d-scene/1.0",
+  "meta": {
+    "name": "家博会品牌展台",
+    "source_image": "refs/booth.jpg",
+    "unit": "m",
+    "notes": "示例场景：单张正面视角照片的参数化重建，尺寸为估计值，非实测"
+  },
+  "photo": {
+    "width": 1920,
+    "height": 1080,
+    "aspect": 1.7778,
+    "palette": [
+      {"hex": "#e8e6e0", "share": 0.42},
+      {"hex": "#2b2f36", "share": 0.23},
+      {"hex": "#b98a4b", "share": 0.14}
+    ],
+    "mean_luma": 0.58,
+    "confidence": 0.0,
+    "method": "由 image_probe.py 从参考图量测，或由视觉分析填写"
+  },
+  "camera": {
+    "position": [0.0, 1.65, 8.5],
+    "target": [0.0, 1.5, 0.0],
+    "fov_deg": 42.0,
+    "up": [0.0, 1.0, 0.0]
+  },
+  "environment": {
+    "background": "#20242c",
+    "ambient": 0.4,
+    "floor": {"enabled": true, "color": "#9a9a96", "roughness": 0.88}
+  },
+  "materials": [
+    {"id": "mat_wall", "name": "白色烤漆板", "base_color": "#e8e6e0", "metallic": 0.0, "roughness": 0.45, "emissive": "#000000", "alpha": 1.0},
+    {"id": "mat_dark", "name": "深灰金属", "base_color": "#2b2f36", "metallic": 0.65, "roughness": 0.35, "emissive": "#000000", "alpha": 1.0},
+    {"id": "mat_wood", "name": "木纹地台", "base_color": "#b98a4b", "metallic": 0.0, "roughness": 0.7, "emissive": "#000000", "alpha": 1.0},
+    {"id": "mat_lightbox", "name": "发光灯箱", "base_color": "#f2f6ff", "metallic": 0.0, "roughness": 0.2, "emissive": "#dce8ff", "alpha": 1.0}
+  ],
+  "objects": [
+    {
+      "id": "back_wall", "name": "背景墙", "parent": null, "primitive": "box",
+      "size": [6.0, 3.0, 0.15], "position": [0.0, 1.5, -1.6],
+      "rotation_deg": [0, 0, 0], "scale": [1, 1, 1], "material": "mat_wall",
+      "segments": 16, "screen_box": [0.12, 0.16, 0.88, 0.72], "depth": 0.85, "confidence": 0.9
+    },
+    {
+      "id": "lightbox", "name": "品牌灯箱", "parent": "back_wall", "primitive": "box",
+      "size": [2.6, 0.9, 0.06], "position": [0.0, 0.7, 0.12],
+      "rotation_deg": [0, 0, 0], "scale": [1, 1, 1], "material": "mat_lightbox",
+      "segments": 16, "screen_box": [0.34, 0.22, 0.66, 0.36], "depth": 0.8, "confidence": 0.85
+    },
+    {
+      "id": "stage", "name": "木纹地台", "parent": null, "primitive": "box",
+      "size": [5.4, 0.18, 3.0], "position": [0.0, 0.09, 0.2],
+      "rotation_deg": [0, 0, 0], "scale": [1, 1, 1], "material": "mat_wood",
+      "segments": 16, "screen_box": [0.16, 0.7, 0.84, 0.9], "depth": 0.4, "confidence": 0.8
+    },
+    {
+      "id": "counter", "name": "接待台", "parent": null, "primitive": "box",
+      "size": [1.8, 1.05, 0.6], "position": [-1.5, 0.7, 0.9],
+      "rotation_deg": [0, 0, 0], "scale": [1, 1, 1], "material": "mat_dark",
+      "segments": 16, "screen_box": [0.17, 0.55, 0.38, 0.76], "depth": 0.3, "confidence": 0.75
+    },
+    {
+      "id": "display_column", "name": "圆柱展柜", "parent": null, "primitive": "cylinder",
+      "size": [0.9, 1.2, 0.9], "position": [1.6, 0.78, 0.6],
+      "rotation_deg": [0, 0, 0], "scale": [1, 1, 1], "material": "mat_wall",
+      "segments": 32, "screen_box": [0.6, 0.5, 0.72, 0.78], "depth": 0.35, "confidence": 0.7
+    },
+    {
+      "id": "product", "name": "主展品", "parent": "display_column", "primitive": "sphere",
+      "size": [0.5, 0.5, 0.5], "position": [0.0, 0.85, 0.0],
+      "rotation_deg": [0, 0, 0], "scale": [1, 1, 1], "material": "mat_dark",
+      "segments": 24, "screen_box": [0.63, 0.42, 0.7, 0.52], "depth": 0.32, "confidence": 0.55
+    },
+    {
+      "id": "sign_pole", "name": "立式导视", "parent": null, "primitive": "cone",
+      "size": [0.5, 2.4, 0.5], "position": [2.9, 1.38, -0.6],
+      "rotation_deg": [0, 0, 0], "scale": [1, 1, 1], "material": "mat_dark",
+      "segments": 24, "screen_box": [0.86, 0.36, 0.93, 0.8], "depth": 0.55, "confidence": 0.45
+    }
+  ],
+  "lights": [
+    {"id": "key", "name": "主光", "type": "area", "position": [-3.0, 5.0, 4.0], "target": [0, 1.2, 0], "color": "#fff4e6", "energy": 900, "size": [3, 3]},
+    {"id": "fill", "name": "补光", "type": "point", "position": [4.0, 3.0, 2.0], "target": [0, 1.2, 0], "color": "#dce8ff", "energy": 420, "size": [1, 1]},
+    {"id": "rim", "name": "轮廓光", "type": "directional", "position": [0.0, 4.0, -5.0], "target": [0, 1.2, 0], "color": "#ffffff", "energy": 260, "size": [1, 1]}
+  ]
+}

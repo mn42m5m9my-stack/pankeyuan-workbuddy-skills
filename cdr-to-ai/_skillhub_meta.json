@@ -1,0 +1,13 @@
+{
+  "name": "CDR 转 AI 设计稿",
+  "installedAt": 1793933350779,
+  "source": "marketplace",
+  "version": "1.0.0",
+  "skillId": "skill_2118525871268454400",
+  "pay_mode": 0,
+  "description_zh": "面向设计师和印刷制作人员的 CDR 转 AI 助手。用户上传 CorelDRAW 的 CDR 设计文件（海报、宣传册、名片、包装、标识、广告物料等），技能先做文件预检（容器类型、版本、体积），再自动选择转换链路并导出 AI 文件，尽量保留页面尺寸、矢量路径、文字、图片和对象层级；多页文件按原页序输出，不遗漏不擅自合并。提供编辑优先（保留文字可编辑）和外观优先（用户确认后文字转曲）两种模式，转换后输出各页 PNG 预览、字体清单和检查报告，明确标注字体缺失、转曲、效果栅格化和需人工复核的位置；不擅自改 CMYK 或 RGB，不静默替换字体，不交付伪装成成功的文件。",
+  "description_en": "A CDR to AI assistant for designers and print production staff. The user uploads a CorelDRAW design file (poster, brochure, business card, packaging, logo or ad material) that needs to open and stay editable in Adobe Illustrator. The skill preflights the file (container, version, size), auto-selects a conversion chain (native CorelDRAW COM automation first, Inkscape or LibreOffice as fallback) and exports AI files preserving page size, vector paths, text, images and object stacking. Multi-page files are output in original page order without merging or dropping. Offers edit-first (keep text editable) and outline-first (convert text to curves after user confirmation) modes, then delivers per-page PNG previews, a font list and a check report marking missing fonts, curved text, rasterized effects and spots needing manual review. It never silently changes CMYK or RGB, never substitutes fonts, and never delivers files disguised as successes.",
+  "iconSource": "https://openplatform-cdn.codebuddy.cn/public/common/capability_cover/195bad5f-89f7-4376-9c41-f20f96f19e08/afe0f061-a58e-4ebd-9d59-4882a653da3f.png",
+  "iconLocalPath": "C:\\Users\\panke\\.workbuddy\\skills\\cdr-to-ai\\_icon.png",
+  "iconDownloadedFrom": "https://openplatform-cdn.codebuddy.cn/public/common/capability_cover/195bad5f-89f7-4376-9c41-f20f96f19e08/afe0f061-a58e-4ebd-9d59-4882a653da3f.png"
+}
