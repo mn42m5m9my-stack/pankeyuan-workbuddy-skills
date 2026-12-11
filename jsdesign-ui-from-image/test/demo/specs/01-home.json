@@ -1,0 +1,707 @@
+{
+  "version": 1,
+  "meta": {
+    "title": "首页",
+    "source": "img/01-home.png",
+    "canvas": {
+      "w": 750,
+      "h": 1624
+    },
+    "pageIndex": 1
+  },
+  "page": {
+    "name": "01-首页",
+    "w": 750,
+    "h": 1624,
+    "background": "#FFFFFF",
+    "children": [
+      {
+        "type": "rect",
+        "name": "顶部品牌区",
+        "x": 0,
+        "y": 0,
+        "w": 750,
+        "h": 420,
+        "fill": {
+          "type": "gradient",
+          "angle": 135,
+          "stops": [
+            {
+              "at": 0,
+              "color": "#FF6B35"
+            },
+            {
+              "at": 1,
+              "color": "#FF2D55"
+            }
+          ]
+        }
+      },
+      {
+        "type": "text",
+        "name": "状态栏时间",
+        "x": 40,
+        "y": 24,
+        "w": 120,
+        "text": "9:41",
+        "size": 28,
+        "weight": 600,
+        "color": "#FFFFFF",
+        "lineHeight": 1.2
+      },
+      {
+        "type": "rect",
+        "name": "信号1",
+        "x": 560,
+        "y": 30,
+        "w": 20,
+        "h": 20,
+        "radius": 3,
+        "fill": "#FFFFFFF2"
+      },
+      {
+        "type": "rect",
+        "name": "信号2",
+        "x": 594,
+        "y": 30,
+        "w": 20,
+        "h": 20,
+        "radius": 3,
+        "fill": "#FFFFFFC4"
+      },
+      {
+        "type": "rect",
+        "name": "信号3",
+        "x": 628,
+        "y": 30,
+        "w": 20,
+        "h": 20,
+        "radius": 3,
+        "fill": "#FFFFFF96"
+      },
+      {
+        "type": "rect",
+        "name": "电池",
+        "x": 672,
+        "y": 30,
+        "w": 42,
+        "h": 20,
+        "radius": 6,
+        "fill": "#FFFFFFD2"
+      },
+      {
+        "type": "text",
+        "name": "页面标题",
+        "x": 40,
+        "y": 96,
+        "w": 520,
+        "text": "今日推荐",
+        "size": 48,
+        "weight": 700,
+        "color": "#FFFFFF",
+        "lineHeight": 1.25
+      },
+      {
+        "type": "text",
+        "name": "页面副标题",
+        "x": 40,
+        "y": 164,
+        "w": 560,
+        "text": "上海国际会展中心 · 周末场",
+        "size": 26,
+        "weight": 400,
+        "color": "#FFFFFFE6",
+        "lineHeight": 1.3
+      },
+      {
+        "type": "rect",
+        "name": "搜索框",
+        "x": 40,
+        "y": 228,
+        "w": 670,
+        "h": 88,
+        "radius": 44,
+        "fill": "#FFFFFF",
+        "shadow": {
+          "color": "#0000001A",
+          "x": 0,
+          "y": 6,
+          "blur": 18,
+          "spread": 0
+        },
+        "children": [
+          {
+            "type": "icon",
+            "name": "搜索图标",
+            "x": 36,
+            "y": 26,
+            "w": 32,
+            "h": 32,
+            "icon": "search",
+            "color": "#969CAA",
+            "strokeWidth": 3
+          },
+          {
+            "type": "text",
+            "name": "搜索占位",
+            "x": 92,
+            "y": 26,
+            "w": 460,
+            "text": "搜索展会、品牌、活动",
+            "size": 28,
+            "weight": 400,
+            "color": "#BEC3CD",
+            "lineHeight": 1.3
+          }
+        ]
+      },
+      {
+        "type": "rect",
+        "name": "Banner",
+        "x": 40,
+        "y": 352,
+        "w": 670,
+        "h": 300,
+        "radius": 28,
+        "fill": {
+          "type": "gradient",
+          "angle": 120,
+          "stops": [
+            {
+              "at": 0,
+              "color": "#2B5CFF"
+            },
+            {
+              "at": 1,
+              "color": "#6E46FF"
+            }
+          ]
+        },
+        "shadow": {
+          "color": "#2B5CFF33",
+          "x": 0,
+          "y": 8,
+          "blur": 22,
+          "spread": 0
+        },
+        "children": [
+          {
+            "type": "text",
+            "name": "Banner标题",
+            "x": 48,
+            "y": 58,
+            "w": 500,
+            "text": "2026 春季家博会",
+            "size": 44,
+            "weight": 700,
+            "color": "#FFFFFF",
+            "lineHeight": 1.25
+          },
+          {
+            "type": "text",
+            "name": "Banner时间",
+            "x": 48,
+            "y": 124,
+            "w": 500,
+            "text": "3.18 - 3.22   国家会展中心",
+            "size": 26,
+            "weight": 400,
+            "color": "#E6EBFF",
+            "lineHeight": 1.3
+          },
+          {
+            "type": "rect",
+            "name": "Banner按钮",
+            "x": 48,
+            "y": 184,
+            "w": 180,
+            "h": 56,
+            "radius": 28,
+            "fill": "#FFFFFF"
+          },
+          {
+            "type": "text",
+            "name": "按钮文字",
+            "x": 48,
+            "y": 198,
+            "w": 180,
+            "text": "立即预登记",
+            "size": 26,
+            "weight": 600,
+            "color": "#2B5CFF",
+            "align": "center",
+            "lineHeight": 1.3
+          },
+          {
+            "type": "ellipse",
+            "name": "指示点1",
+            "x": 300,
+            "y": 264,
+            "w": 10,
+            "h": 10,
+            "fill": "#FFFFFF"
+          },
+          {
+            "type": "ellipse",
+            "name": "指示点2",
+            "x": 330,
+            "y": 264,
+            "w": 10,
+            "h": 10,
+            "fill": "#FFFFFF78"
+          },
+          {
+            "type": "ellipse",
+            "name": "指示点3",
+            "x": 360,
+            "y": 264,
+            "w": 10,
+            "h": 10,
+            "fill": "#FFFFFF78"
+          }
+        ]
+      },
+      {
+        "type": "ellipse",
+        "name": "金刚区底1",
+        "x": 84,
+        "y": 700,
+        "w": 88,
+        "h": 88,
+        "fill": "#FF7D001F"
+      },
+      {
+        "type": "icon",
+        "name": "门票",
+        "x": 102,
+        "y": 718,
+        "w": 52,
+        "h": 52,
+        "icon": "coupon",
+        "color": "#FF7D00",
+        "strokeWidth": 2
+      },
+      {
+        "type": "text",
+        "name": "门票字",
+        "x": 68,
+        "y": 804,
+        "w": 120,
+        "text": "门票",
+        "size": 26,
+        "weight": 400,
+        "color": "#3C424E",
+        "align": "center",
+        "lineHeight": 1.3
+      },
+      {
+        "type": "ellipse",
+        "name": "金刚区底2",
+        "x": 252,
+        "y": 700,
+        "w": 88,
+        "h": 88,
+        "fill": "#2B5CFF1F"
+      },
+      {
+        "type": "icon",
+        "name": "展商",
+        "x": 270,
+        "y": 718,
+        "w": 52,
+        "h": 52,
+        "icon": "home",
+        "color": "#2B5CFF",
+        "strokeWidth": 2
+      },
+      {
+        "type": "text",
+        "name": "展商字",
+        "x": 236,
+        "y": 804,
+        "w": 120,
+        "text": "展商",
+        "size": 26,
+        "weight": 400,
+        "color": "#3C424E",
+        "align": "center",
+        "lineHeight": 1.3
+      },
+      {
+        "type": "ellipse",
+        "name": "金刚区底3",
+        "x": 420,
+        "y": 700,
+        "w": 88,
+        "h": 88,
+        "fill": "#00B42A1F"
+      },
+      {
+        "type": "icon",
+        "name": "活动",
+        "x": 438,
+        "y": 718,
+        "w": 52,
+        "h": 52,
+        "icon": "gift",
+        "color": "#00B42A",
+        "strokeWidth": 2
+      },
+      {
+        "type": "text",
+        "name": "活动字",
+        "x": 404,
+        "y": 804,
+        "w": 120,
+        "text": "活动",
+        "size": 26,
+        "weight": 400,
+        "color": "#3C424E",
+        "align": "center",
+        "lineHeight": 1.3
+      },
+      {
+        "type": "ellipse",
+        "name": "金刚区底4",
+        "x": 588,
+        "y": 700,
+        "w": 88,
+        "h": 88,
+        "fill": "#722ED11F"
+      },
+      {
+        "type": "icon",
+        "name": "服务",
+        "x": 606,
+        "y": 718,
+        "w": 52,
+        "h": 52,
+        "icon": "service",
+        "color": "#722ED1",
+        "strokeWidth": 2
+      },
+      {
+        "type": "text",
+        "name": "服务字",
+        "x": 572,
+        "y": 804,
+        "w": 120,
+        "text": "服务",
+        "size": 26,
+        "weight": 400,
+        "color": "#3C424E",
+        "align": "center",
+        "lineHeight": 1.3
+      },
+      {
+        "type": "text",
+        "name": "区块标题",
+        "x": 40,
+        "y": 892,
+        "w": 240,
+        "text": "热门活动",
+        "size": 36,
+        "weight": 700,
+        "color": "#1D2129",
+        "lineHeight": 1.3
+      },
+      {
+        "type": "text",
+        "name": "查看全部",
+        "x": 555,
+        "y": 900,
+        "w": 155,
+        "text": "查看全部 >",
+        "size": 24,
+        "weight": 400,
+        "color": "#86909C",
+        "align": "right",
+        "lineHeight": 1.3
+      },
+      {
+        "type": "frame",
+        "name": "卡片-智能家居",
+        "x": 40,
+        "y": 960,
+        "w": 670,
+        "h": 240,
+        "radius": 24,
+        "fill": "#FFFFFF",
+        "shadow": {
+          "color": "#00000014",
+          "x": 0,
+          "y": 6,
+          "blur": 18,
+          "spread": 0
+        },
+        "children": [
+          {
+            "type": "image",
+            "name": "卡片图1",
+            "x": 20,
+            "y": 20,
+            "w": 200,
+            "h": 200,
+            "radius": 20,
+            "fit": "FILL",
+            "crop": [
+              60,
+              980,
+              200,
+              200
+            ],
+            "src": "assets/01-home/card1.png"
+          },
+          {
+            "type": "text",
+            "name": "卡片标题1",
+            "x": 248,
+            "y": 30,
+            "w": 320,
+            "text": "智能家居专场",
+            "size": 30,
+            "weight": 600,
+            "color": "#1D2129",
+            "lineHeight": 1.3
+          },
+          {
+            "type": "text",
+            "name": "卡片描述1",
+            "x": 248,
+            "y": 80,
+            "w": 320,
+            "text": "全场满 3000 减 500",
+            "size": 24,
+            "weight": 400,
+            "color": "#86909C",
+            "lineHeight": 1.3
+          },
+          {
+            "type": "rect",
+            "name": "标签底1",
+            "x": 248,
+            "y": 132,
+            "w": 160,
+            "h": 44,
+            "radius": 22,
+            "fill": "#FF2D5526"
+          },
+          {
+            "type": "text",
+            "name": "标签字1",
+            "x": 264,
+            "y": 142,
+            "w": 130,
+            "text": "限时 3 天",
+            "size": 22,
+            "weight": 600,
+            "color": "#FF2D55",
+            "lineHeight": 1.3
+          },
+          {
+            "type": "text",
+            "name": "价格1",
+            "x": 470,
+            "y": 28,
+            "w": 160,
+            "text": "¥1999",
+            "size": 34,
+            "weight": 700,
+            "color": "#FF2D55",
+            "align": "right",
+            "lineHeight": 1.3
+          }
+        ]
+      },
+      {
+        "type": "frame",
+        "name": "卡片-全屋定制",
+        "x": 40,
+        "y": 1224,
+        "w": 670,
+        "h": 240,
+        "radius": 24,
+        "fill": "#FFFFFF",
+        "shadow": {
+          "color": "#00000014",
+          "x": 0,
+          "y": 6,
+          "blur": 18,
+          "spread": 0
+        },
+        "children": [
+          {
+            "type": "image",
+            "name": "卡片图2",
+            "x": 20,
+            "y": 20,
+            "w": 200,
+            "h": 200,
+            "radius": 20,
+            "fit": "FILL",
+            "crop": [
+              60,
+              1244,
+              200,
+              200
+            ],
+            "src": "assets/01-home/card2.png"
+          },
+          {
+            "type": "text",
+            "name": "卡片标题2",
+            "x": 248,
+            "y": 30,
+            "w": 320,
+            "text": "全屋定制特惠",
+            "size": 30,
+            "weight": 600,
+            "color": "#1D2129",
+            "lineHeight": 1.3
+          },
+          {
+            "type": "text",
+            "name": "卡片描述2",
+            "x": 248,
+            "y": 80,
+            "w": 320,
+            "text": "免费上门测量设计",
+            "size": 24,
+            "weight": 400,
+            "color": "#86909C",
+            "lineHeight": 1.3
+          },
+          {
+            "type": "text",
+            "name": "价格2",
+            "x": 470,
+            "y": 28,
+            "w": 160,
+            "text": "¥0",
+            "size": 34,
+            "weight": 700,
+            "color": "#FF2D55",
+            "align": "right",
+            "lineHeight": 1.3
+          }
+        ]
+      },
+      {
+        "type": "frame",
+        "name": "TabBar",
+        "x": 0,
+        "y": 1496,
+        "w": 750,
+        "h": 128,
+        "fill": "#FFFFFF",
+        "children": [
+          {
+            "type": "line",
+            "name": "TabBar顶线",
+            "x": 0,
+            "y": 0,
+            "w": 750,
+            "h": 1,
+            "color": "#F0F1F4"
+          },
+          {
+            "type": "icon",
+            "name": "Tab首页",
+            "x": 78,
+            "y": 30,
+            "w": 32,
+            "h": 32,
+            "icon": "home",
+            "color": "#FF2D55",
+            "strokeWidth": 2.4
+          },
+          {
+            "type": "text",
+            "name": "Tab首页字",
+            "x": 54,
+            "y": 74,
+            "w": 80,
+            "text": "首页",
+            "size": 22,
+            "weight": 600,
+            "color": "#FF2D55",
+            "align": "center",
+            "lineHeight": 1.3
+          },
+          {
+            "type": "icon",
+            "name": "Tab展会",
+            "x": 266,
+            "y": 30,
+            "w": 32,
+            "h": 32,
+            "icon": "calendar",
+            "color": "#86909C",
+            "strokeWidth": 2.2
+          },
+          {
+            "type": "text",
+            "name": "Tab展会字",
+            "x": 242,
+            "y": 74,
+            "w": 80,
+            "text": "展会",
+            "size": 22,
+            "weight": 400,
+            "color": "#86909C",
+            "align": "center",
+            "lineHeight": 1.3
+          },
+          {
+            "type": "icon",
+            "name": "Tab消息",
+            "x": 454,
+            "y": 30,
+            "w": 32,
+            "h": 32,
+            "icon": "bell",
+            "color": "#86909C",
+            "strokeWidth": 2.2
+          },
+          {
+            "type": "text",
+            "name": "Tab消息字",
+            "x": 430,
+            "y": 74,
+            "w": 80,
+            "text": "消息",
+            "size": 22,
+            "weight": 400,
+            "color": "#86909C",
+            "align": "center",
+            "lineHeight": 1.3
+          },
+          {
+            "type": "icon",
+            "name": "Tab我的",
+            "x": 642,
+            "y": 30,
+            "w": 32,
+            "h": 32,
+            "icon": "user",
+            "color": "#86909C",
+            "strokeWidth": 2.2
+          },
+          {
+            "type": "text",
+            "name": "Tab我的字",
+            "x": 618,
+            "y": 74,
+            "w": 80,
+            "text": "我的",
+            "size": 22,
+            "weight": 400,
+            "color": "#86909C",
+            "align": "center",
+            "lineHeight": 1.3
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<style>
+  :root {
+    --bg: #ffffff;
+    --panel: #f7f8fa;
+    --line: #e5e6eb;
+    --text: #1d2129;
+    --sub: #86909c;
+    --brand: #2b5cff;
+    --brand-weak: #eef2ff;
+    --ok: #00b42a;
+    --warn: #ff7d00;
+    --err: #f53f3f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-size: 12px;
+    color: var(--text);
+    background: var(--bg);
+    user-select: none;
+  }
+  .wrap { display: flex; flex-direction: column; height: 100vh; }
+  header {
+    padding: 14px 16px 10px;
+    border-bottom: 1px solid var(--line);
+  }
+  .title { font-size: 14px; font-weight: 600; letter-spacing: .3px; display: flex; align-items: center; gap: 8px; }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--sub); }
+  .dot.on { background: var(--ok); box-shadow: 0 0 0 3px rgba(0,180,42,.12); }
+  .dot.err { background: var(--err); box-shadow: 0 0 0 3px rgba(245,63,63,.12); }
+  .hint { margin-top: 6px; font-size: 11px; color: var(--sub); line-height: 1.5; }
+
+  .body { flex: 1; overflow-y: auto; padding: 12px 16px; }
+  .body::-webkit-scrollbar { width: 6px; }
+  .body::-webkit-scrollbar-thumb { background: #d9dbe0; border-radius: 3px; }
+
+  .row { display: flex; gap: 8px; align-items: center; }
+  .field {
+    flex: 1; height: 30px; padding: 0 10px;
+    border: 1px solid var(--line); border-radius: 6px;
+    font-size: 11px; color: var(--text); background: #fff;
+    font-family: ui-monospace, Consolas, monospace;
+    outline: none;
+  }
+  .field:focus { border-color: var(--brand); }
+
+  button {
+    height: 30px; padding: 0 12px; border-radius: 6px;
+    border: 1px solid var(--line); background: #fff; color: var(--text);
+    font-size: 12px; cursor: pointer; white-space: nowrap;
+    transition: all .15s;
+    font-family: inherit;
+  }
+  button:hover { border-color: #c9cdd4; background: #fafafa; }
+  button:active { transform: translateY(1px); }
+  button.primary {
+    width: 100%; height: 38px; background: var(--brand); color: #fff;
+    border: none; font-size: 13px; font-weight: 600; margin-top: 12px;
+  }
+  button.primary:hover { background: #1f4ae0; }
+  button.primary:disabled { background: #c9cdd4; cursor: not-allowed; transform: none; }
+  button.ghost { background: var(--panel); }
+
+  .section { margin-top: 16px; }
+  .section-title {
+    font-size: 11px; font-weight: 600; color: var(--sub);
+    letter-spacing: .5px; margin-bottom: 8px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .section-title span.link { color: var(--brand); font-weight: 400; cursor: pointer; }
+
+  .list { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .item {
+    display: flex; align-items: center; gap: 8px;
+    padding: 8px 10px; border-bottom: 1px solid var(--line);
+    cursor: pointer; transition: background .12s;
+  }
+  .item:last-child { border-bottom: none; }
+  .item:hover { background: var(--panel); }
+  .item input { width: 13px; height: 13px; accent-color: var(--brand); cursor: pointer; }
+  .item .name { flex: 1; font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .item .count { font-size: 10px; color: var(--sub); }
+
+  .empty {
+    padding: 20px 12px; text-align: center; color: var(--sub);
+    font-size: 11px; line-height: 1.7;
+  }
+
+  textarea {
+    width: 100%; height: 90px; resize: none; padding: 8px 10px;
+    border: 1px solid var(--line); border-radius: 6px;
+    font-family: ui-monospace, Consolas, monospace; font-size: 10px;
+    line-height: 1.5; outline: none; color: var(--text);
+  }
+  textarea:focus { border-color: var(--brand); }
+
+  .log {
+    margin-top: 10px; font-size: 10px; color: var(--sub);
+    line-height: 1.7; max-height: 90px; overflow-y: auto;
+    font-family: ui-monospace, Consolas, monospace;
+  }
+  .log .e { color: var(--err); }
+  .log .w { color: var(--warn); }
+  .log .s { color: var(--ok); }
+
+  footer {
+    padding: 10px 16px; border-top: 1px solid var(--line);
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 10px; color: var(--sub);
+  }
+  .switch { cursor: pointer; color: var(--brand); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="title"><span class="dot" id="statusDot"></span>图转UI · Figma</div>
+    <div class="hint" id="statusText">先启动本地桥，再点连接</div>
+    <div class="hint" id="capsText" style="font-family:ui-monospace,monospace;font-size:10px;margin-top:4px"></div>
+  </header>
+
+  <div class="body">
+    <div class="section" style="margin-top:0">
+      <div class="section-title">本地桥地址</div>
+      <div class="row">
+        <input class="field" id="baseUrl" value="http://127.0.0.1:8791" />
+        <button id="btnConnect">连接</button>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">
+        <span>待生成页面</span>
+        <span class="link" id="btnAll">全选</span>
+      </div>
+      <div class="list" id="pageList">
+        <div class="empty">连接后显示页面列表<br />也可以直接在下方粘贴 spec</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">
+        <span>或粘贴 spec</span>
+        <span class="link" id="btnPasteUse">用这段</span>
+      </div>
+      <textarea id="pasteBox" placeholder='{ "page": { "name": "首页", "w": 750, "h": 1624, "children": [] } }'></textarea>
+    </div>
+
+    <button class="primary" id="btnBuild" disabled>生成到画布</button>
+
+    <div class="log" id="log"></div>
+  </div>
+
+  <footer>
+    <span id="footLeft">未连接</span>
+    <span class="switch" id="btnClose">关闭插件</span>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var baseUrl = "http://127.0.0.1:8791";
+  var pages = [];
+  var selected = {};
+  var lastSpecs = null;
+  var logEl = document.getElementById("log");
+  var dot = document.getElementById("statusDot");
+  var statusText = document.getElementById("statusText");
+  var listEl = document.getElementById("pageList");
+
+  function log(msg, cls) {
+    var line = document.createElement("div");
+    if (cls) line.className = cls;
+    line.textContent = msg;
+    logEl.appendChild(line);
+    logEl.scrollTop = logEl.scrollHeight;
+    while (logEl.children.length > 60) logEl.removeChild(logEl.firstChild);
+  }
+
+  function setStatus(kind, text) {
+    dot.className = "dot" + (kind === "ok" ? " on" : kind === "err" ? " err" : "");
+    statusText.textContent = text;
+    document.getElementById("footLeft").textContent = text;
+  }
+
+  function renderList() {
+    if (!pages.length) {
+      listEl.innerHTML = '<div class="empty">没有页面</div>';
+      return;
+    }
+    listEl.innerHTML = "";
+    pages.forEach(function (p) {
+      var item = document.createElement("label");
+      item.className = "item";
+      var cb = document.createElement("input");
+      cb.type = "checkbox";
+      cb.checked = !!selected[p.file];
+      cb.addEventListener("change", function () {
+        selected[p.file] = cb.checked;
+        updateBuildBtn();
+      });
+      var name = document.createElement("div");
+      name.className = "name";
+      name.textContent = p.name || p.file;
+      var count = document.createElement("div");
+      count.className = "count";
+      count.textContent = (p.nodes || 0) + " 层";
+      item.appendChild(cb);
+      item.appendChild(name);
+      item.appendChild(count);
+      listEl.appendChild(item);
+    });
+  }
+
+  function updateBuildBtn() {
+    var n = Object.keys(selected).filter(function (k) { return selected[k]; }).length;
+    var btn = document.getElementById("btnBuild");
+    btn.disabled = n === 0 && !lastSpecs;
+    btn.textContent = n > 0 ? "生成到画布（" + n + " 页）" : (lastSpecs ? "生成粘贴的 spec" : "生成到画布");
+  }
+
+  function connect() {
+    baseUrl = document.getElementById("baseUrl").value.trim().replace(/\/$/, "");
+    setStatus("", "连接中…");
+    fetch(baseUrl + "/api/pages")
+      .then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      })
+      .then(function (data) {
+        pages = data.pages || [];
+        pages.forEach(function (p) { if (!(p.file in selected)) selected[p.file] = true; });
+        renderList();
+        updateBuildBtn();
+        setStatus("ok", "已连接 · " + pages.length + " 页");
+        log("桥已连接，检测到 " + pages.length + " 页", "s");
+      })
+      .catch(function (e) {
+        setStatus("err", "连接失败");
+        log("连接失败：" + e.message, "e");
+        log("确认已在命令行运行 serve.py，且地址端口一致", "w");
+      });
+  }
+
+  document.getElementById("btnConnect").addEventListener("click", connect);
+
+  document.getElementById("btnAll").addEventListener("click", function () {
+    var allOn = pages.every(function (p) { return selected[p.file]; });
+    pages.forEach(function (p) { selected[p.file] = !allOn; });
+    renderList();
+    updateBuildBtn();
+  });
+
+  document.getElementById("btnPasteUse").addEventListener("click", function () {
+    var raw = document.getElementById("pasteBox").value.trim();
+    if (!raw) { log("先粘贴 spec", "w"); return; }
+    try {
+      var spec = JSON.parse(raw);
+      lastSpecs = [spec];
+      document.getElementById("btnBuild").disabled = false;
+      updateBuildBtn();
+      log("已载入粘贴的 spec：" + ((spec.page && spec.page.name) || "未命名"), "s");
+    } catch (e) {
+      log("JSON 解析失败：" + e.message, "e");
+    }
+  });
+
+  document.getElementById("btnBuild").addEventListener("click", function () {
+    var btn = document.getElementById("btnBuild");
+    btn.disabled = true;
+    logEl.innerHTML = "";
+    setStatus("", "生成中…");
+
+    var files = Object.keys(selected).filter(function (k) { return selected[k]; });
+    if (lastSpecs && files.length === 0) {
+      parent.postMessage({ pluginMessage: { type: "build", specs: lastSpecs, baseUrl: baseUrl } }, "*");
+      setStatus("ok", "已提交");
+      setTimeout(function () { btn.disabled = false; }, 1200);
+      return;
+    }
+
+    log("拉取 " + files.length + " 份 spec…");
+    Promise.all(files.map(function (f) {
+      return fetch(baseUrl + "/" + f).then(function (r) { return r.json(); });
+    })).then(function (specs) {
+      var total = 0;
+      specs.forEach(function (s) {
+        (function count(list) {
+          (list || []).forEach(function (n) { total++; count(n.children); });
+        })(s.page && s.page.children);
+      });
+      log("共 " + specs.length + " 页 / " + total + " 层，开始建图层…");
+      parent.postMessage({ pluginMessage: { type: "build", specs: specs, baseUrl: baseUrl } }, "*");
+      setStatus("ok", "生成中…");
+    }).catch(function (e) {
+      log("拉取失败：" + e.message, "e");
+      setStatus("err", "拉取失败");
+      btn.disabled = false;
+    });
+  });
+
+  document.getElementById("btnClose").addEventListener("click", function () {
+    parent.postMessage({ pluginMessage: { type: "close" } }, "*");
+  });
+
+  window.onmessage = function (event) {
+    var msg = event.data && event.data.pluginMessage;
+    if (!msg) return;
+    if (msg.type === "caps") {
+      var c = msg.caps || {};
+      var parts = [];
+      ["createImage", "createImageAsync", "createNodeFromSvg", "base64Decode", "listAvailableFontsAsync"].forEach(function (k) {
+        parts.push(k + (c[k] ? " ✓" : " ✗"));
+      });
+      var plat = c.platform === "jsdesign" ? "即时设计" : "Figma";
+      document.getElementById("capsText").textContent = plat + "  " + parts.join("  ");
+      if (!c.createImage) log("注意：createImage 不可用，图片会改用 SVG 内嵌", "w");
+      if (c.platform === "figma") log("Figma 模式：中文由 Figma 内置回退渲染，英文走 web-safe 字体", "s");
+      return;
+    }
+    if (msg.type === "done") {
+      setStatus(msg.errors.length ? "err" : "ok", "完成 · " + msg.count + " 页");
+      log("生成完成：" + msg.count + " 页", "s");
+      if (msg.sizes && msg.sizes.length) {
+        msg.sizes.forEach(function (s) {
+          log("· " + s.name + "  " + s.w + "×" + s.h + "  " + s.children + " 个子层", "s");
+        });
+      }
+      if (msg.errors && msg.errors.length) {
+        msg.errors.slice(0, 30).forEach(function (e) {
+          log("· " + e.scope + "：" + e.message, "e");
+        });
+        if (msg.errors.length > 30) log("… 还有 " + (msg.errors.length - 30) + " 条", "w");
+      }
+      document.getElementById("btnBuild").disabled = false;
+    }
+  };
+
+  setStatus("", "先启动本地桥，再点连接");
+
+  // 调试用：地址后加 ?autoconnect=1 时打开面板即自动连接
+  if (location.search.indexOf("autoconnect=1") >= 0) {
+    setTimeout(connect, 200);
+  }
+})();
+</script>
+</body>
+</html>

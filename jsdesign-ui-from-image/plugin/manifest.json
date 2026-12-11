@@ -1,0 +1,20 @@
+{
+  "name": "图转UI · 小程序改版",
+  "id": "1850000000000000001",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "http://localhost:8791",
+      "http://127.0.0.1:8791"
+    ],
+    "devAllowedDomains": [
+      "http://localhost:8791",
+      "http://127.0.0.1:8791"
+    ],
+    "reasoning": "仅连接本机 serve.py 读取 spec 图层数据；图片已 base64 内嵌，不访问任何外网。"
+  }
+}

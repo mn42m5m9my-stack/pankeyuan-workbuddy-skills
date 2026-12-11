@@ -1,0 +1,5 @@
+{
+  "_placeholder": true,
+  "_note": "运行时产物占位文件，真实内容由 scripts/scan.py 与模型裁决流程在运行时生成到 /tmp/adjudications.json。请勿把本文件当作包内固定资源使用。详见 references/runtime-artifacts.md",
+  "_generatedAt": "runtime"
+}

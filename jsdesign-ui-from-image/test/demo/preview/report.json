@@ -1,0 +1,14 @@
+{
+  "pages": [
+    {
+      "page": "01-首页",
+      "spec": "specs\\01-home.json",
+      "nodes": 55,
+      "errors": 0,
+      "warnings": 0,
+      "diff": 4.4,
+      "source": "img\\01-home.png",
+      "ok": true
+    }
+  ]
+}

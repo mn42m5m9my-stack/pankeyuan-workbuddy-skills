@@ -1,0 +1,13 @@
+{
+  "name": "直播违禁话术纠正",
+  "installedAt": 1793755336457,
+  "source": "marketplace",
+  "version": "1.0.1",
+  "skillId": "skill_2117786485785513984",
+  "pay_mode": 0,
+  "description_zh": "直播违禁话术纠正，是一款专业的直播话术违禁词检测与替换工具，能够自动识别你上传的直播脚本中所有违禁词，并从《广告法》《反不正当竞争法》等法律法规以及抖音、快手等平台规则多个维度精准标注每条违禁词的风险等级与具体违规依据，同时为你提供合规的替换话术，并详细解释为什么原词不能用、替换后的词为什么安全，帮助主播和运营团队在开播前快速规避封号、限流、罚款等风险，让每一场直播都安心合规。",
+  "description_en": "Live Script Compliance is a professional livestream script prohibited-term detector and rewriter. It automatically identifies every prohibited term in the script you upload, and from multiple dimensions — the Advertising Law, the Anti-Unfair Competition Law, and platform rules from Douyin, Kuaishou and beyond — precisely labels each violation with its risk level and the specific legal basis. It then provides compliant replacement wording and explains in detail why the original wording cannot be used and why the replacement is safe, helping host and operations teams avoid account bans, traffic restrictions and fines before going live, so every session is compliant and peace of mind.",
+  "iconSource": "https://openplatform-cdn.codebuddy.cn/public/common/capability_cover/f2ed095e-2700-45e4-922a-c607bd421858/57169166-8a23-4aa8-8fd6-a7221a69af4a.png",
+  "iconLocalPath": "C:\\Users\\panke\\.workbuddy\\skills\\live-script-compliance\\_icon.png",
+  "iconDownloadedFrom": "https://openplatform-cdn.codebuddy.cn/public/common/capability_cover/f2ed095e-2700-45e4-922a-c607bd421858/57169166-8a23-4aa8-8fd6-a7221a69af4a.png"
+}

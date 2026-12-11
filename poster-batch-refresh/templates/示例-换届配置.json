@@ -1,0 +1,74 @@
+{
+  "_说明": "这是 probe.py 生成后的样子，照着填即可。values 是主入口：同一字段在所有文件里共用一个新值；某个位置要不一样就写进 overrides。所有相对路径按本文件所在目录解析。",
+  "out": "换届输出",
+  "format": "jpg",
+  "quality": 10,
+  "saveSource": true,
+
+  "values": {
+    "主题": "第13届<BRAND_A>",
+    "时间": "2027年3月12-14日",
+    "地址": "广州·琶洲国际会展中心",
+    "副标题": "整装定制 · 智能家居 · 全屋家电 · 软装陈设"
+  },
+
+  "qrcode": "二维码/2027报名码.png",
+
+  "targets": [
+    {
+      "file": "01-竖版.psd",
+      "engine": "ps",
+      "kind": "text",
+      "field": "主题",
+      "layer": "主题",
+      "old": "第12届<BRAND_A>"
+    },
+    {
+      "file": "01-竖版.psd",
+      "engine": "ps",
+      "kind": "text",
+      "field": "时间",
+      "layer": "日期",
+      "old": "2026年12月4-6日"
+    },
+    {
+      "file": "01-竖版.psd",
+      "engine": "ps",
+      "kind": "image",
+      "field": "二维码",
+      "layer": "二维码"
+    },
+    {
+      "file": "02-横版.ai",
+      "engine": "ai",
+      "kind": "text",
+      "field": "地址",
+      "old": "上海·国家会展中心",
+      "idx": 2
+    },
+    {
+      "file": "02-横版.ai",
+      "engine": "ai",
+      "kind": "image",
+      "field": "二维码",
+      "idx": 0,
+      "idxKind": "placed",
+      "mode": "contain"
+    }
+  ],
+
+  "overrides": {
+    "02-横版.ai::地址": "广州·保利世贸博览馆"
+  },
+
+  "_可选参数": {
+    "targets[].wrap": "超宽时先按分隔符换行，保住字号。副标题这类支持换行，时间/地址不建议开",
+    "targets[].maxLines": "配合 wrap，最多几行，默认 2",
+    "targets[].maxGrow": "允许比原文案宽多少倍，默认 1.15；超宽的标题可以给 1.3",
+    "targets[].shrinkFloor": "最小缩字比例，默认 0.55；低于 0.78 会在报告里点名",
+    "targets[].mode": "图片适配方式：contain 完整放入（二维码用这个）/ cover 填满裁切",
+    "format": "jpg 或 png",
+    "quality": "JPG 质量 1-12，默认 10",
+    "saveSource": "true 时在输出目录另存一份改好的 psd/ai"
+  }
+}

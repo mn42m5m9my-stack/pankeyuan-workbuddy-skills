@@ -1,0 +1,4 @@
+【运行时产物占位文件】
+这是运行时产物占位，真实内容由 Step 4 的定稿话术写入 /tmp/revised.txt。
+本文件仅用于避免平台资产完整性检测把「SKILL.md 中提到的文件名」误判为包内缺失的内置文件。
+详见 references/runtime/README.md

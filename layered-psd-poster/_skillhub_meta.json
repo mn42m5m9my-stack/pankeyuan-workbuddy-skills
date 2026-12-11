@@ -1,0 +1,13 @@
+{
+  "name": "图层可编辑PSD海报生成",
+  "installedAt": 1793583625841,
+  "source": "marketplace",
+  "version": "1.0.0",
+  "skillId": "skill_2115613546201362432",
+  "pay_mode": 0,
+  "description_zh": "把主视觉素材排成图层可编辑的 Photoshop PSD 海报。标题、日期、地点等每行文字都保留为真实可编辑文本层，背景保留为智能对象，成品可直接在 Photoshop 里继续精修。适用于海报、展会主视觉、展板、朋友圈图与印刷稿，也支持一个版式批量套出多种尺寸。",
+  "description_en": "Turn a key visual into a layered, fully editable Photoshop PSD poster. Every headline, date and label stays a real text layer and the background stays a smart object, so the file can be refined further in Photoshop. Use for posters, exhibition key visuals, booth boards, social images and print artwork, or to re-cut one layout into several sizes.",
+  "iconSource": "https://openplatform-cdn.codebuddy.cn/public/common/capability_cover/dc294230-023d-47ab-8a62-202c363525ea/f0948ee2-c2f4-490f-be31-630fe2c1af1b.png",
+  "iconLocalPath": "C:\\Users\\panke\\.workbuddy\\skills\\layered-psd-poster\\_icon.png",
+  "iconDownloadedFrom": "https://openplatform-cdn.codebuddy.cn/public/common/capability_cover/dc294230-023d-47ab-8a62-202c363525ea/f0948ee2-c2f4-490f-be31-630fe2c1af1b.png"
+}

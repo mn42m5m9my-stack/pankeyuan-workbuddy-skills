@@ -1,0 +1,64 @@
+{
+  "file": "C:\\Users\\panke\\.workbuddy\\skills\\jsdesign-ui-from-image\\test\\demo\\specs\\01-home.json",
+  "canvas": [
+    750,
+    1624
+  ],
+  "page_name": "01-首页",
+  "nodes": 55,
+  "types": {
+    "rect": 9,
+    "text": 24,
+    "icon": 9,
+    "ellipse": 7,
+    "frame": 3,
+    "image": 2,
+    "line": 1
+  },
+  "font_sizes": [
+    22,
+    24,
+    26,
+    28,
+    30,
+    34,
+    36,
+    44,
+    48
+  ],
+  "colors": [
+    "#00B42A1F",
+    "#1D2129",
+    "#2B5CFF",
+    "#2B5CFF1F",
+    "#3C424E",
+    "#6E46FF",
+    "#722ED11F",
+    "#86909C",
+    "#BEC3CD",
+    "#E6EBFF",
+    "#FF2D55",
+    "#FF2D5526",
+    "#FF6B35",
+    "#FF7D001F",
+    "#FFFFFF",
+    "#FFFFFF78",
+    "#FFFFFF96",
+    "#FFFFFFC4",
+    "#FFFFFFD2",
+    "#FFFFFFE6",
+    "#FFFFFFF2"
+  ],
+  "radii": [
+    3,
+    6,
+    20,
+    22,
+    24,
+    28,
+    44
+  ],
+  "errors": [],
+  "warnings": [],
+  "fixes": []
+}
