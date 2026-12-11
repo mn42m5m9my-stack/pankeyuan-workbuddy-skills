@@ -6,7 +6,7 @@
 ## 安装
 
 ```bash
-git clone --depth 1 https://github.com/mm42m59my-stack/pankeyuan-workbuddy-skills.git
+git clone --depth 1 https://github.com/mn42m5m9my-stack/pankeyuan-workbuddy-skills.git
 cp -r pankeyuan-workbuddy-skills/*/ ~/.workbuddy/skills/
 ```
 
